@@ -574,6 +574,7 @@ The major result is the XQMAC8 packed INT8 MAC instruction, which reduces full-m
 XREQUANT successfully fuses fixed-point requantization, rounding, shifting, zero-point addition, and saturation into one custom instruction and substantially reduces instructions per output for residual ADD operations. Its local arithmetic savings are partially offset by additional load overhead in the first RGB convolution.
 
 All B0, X1, and X2 configurations preserve full-model correctness.
+
 ---
 
 # Final Stage: CV-Wally RTL, Verification and PPA
