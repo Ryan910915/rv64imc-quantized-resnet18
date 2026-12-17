@@ -1,0 +1,45 @@
+host=ws34  2026-12-11 14:17:28  patch=5b21065c
+localparam DCACHE_NUMWAYS =  32'd4;
+localparam DCACHE_WAYSIZEINBYTES =  32'd16384;
+localparam DCACHE_LINELENINBITS =  32'd512;
+localparam RAM_LATENCY = 32'b0;
+[PASS] full_X3_64K (34621s)
+X3_64K 0_TRANSPOSE macs=0 cycles=1078595 instret=1003620 load_stall=1 dmiss=4718 dstall=74855 istall=96 brmiss=19
+X3_64K 1_PAD macs=0 cycles=1007746 instret=787717 load_stall=231 dmiss=4842 dstall=68197 istall=133 brmiss=359
+X3_64K 2_CONV_2D macs=118013952 cycles=71048851 instret=67016965 load_stall=15337 dmiss=15495 dstall=272261 istall=230 brmiss=228323
+X3_64K 3_PAD macs=0 cycles=673952 instret=293149 load_stall=341 dmiss=25554 dstall=379941 istall=10 brmiss=199
+X3_64K 4_MAX_POOL_2D macs=0 cycles=11302847 instret=10386866 load_stall=3138 dmiss=16026 dstall=187164 istall=97 brmiss=354952
+X3_64K 5_CONV_2D macs=115605504 cycles=41455515 instret=38523615 load_stall=174479 dmiss=24801 dstall=279454 istall=30 brmiss=16863
+X3_64K 6_CONV_2D macs=115605504 cycles=41343582 instret=38523615 load_stall=174480 dmiss=12955 dstall=159497 istall=0 brmiss=16703
+X3_64K 7_ADD macs=0 cycles=3339704 instret=3018125 load_stall=1 dmiss=9464 dstall=120486 istall=81 brmiss=25
+X3_64K 8_CONV_2D macs=115605504 cycles=41460938 instret=38523615 load_stall=174480 dmiss=25539 dstall=287289 istall=0 brmiss=16687
+X3_64K 9_CONV_2D macs=115605504 cycles=41490395 instret=38523615 load_stall=174480 dmiss=28748 dstall=318694 istall=0 brmiss=16682
+X3_64K 10_ADD macs=0 cycles=3339186 instret=3018125 load_stall=1 dmiss=9463 dstall=120066 istall=0 brmiss=16
+X3_64K 11_PAD macs=0 cycles=171458 instret=77717 load_stall=173 dmiss=6512 dstall=93297 istall=0 brmiss=107
+X3_64K 12_CONV_2D macs=57802752 cycles=20816546 instret=19037330 load_stall=52442 dmiss=57066 dstall=588881 istall=0 brmiss=7375
+X3_64K 13_CONV_2D macs=115605504 cycles=41003276 instret=36465901 load_stall=100604 dmiss=226796 dstall=2284083 istall=0 brmiss=117664
+X3_64K 14_CONV_2D macs=6422528 cycles=3877143 instret=3507681 load_stall=2700 dmiss=3339 dstall=44590 istall=0 brmiss=6535
+X3_64K 15_ADD macs=0 cycles=1672330 instret=1512845 load_stall=1 dmiss=4746 dstall=58849 istall=0 brmiss=13
+X3_64K 16_CONV_2D macs=115605504 cycles=41020757 instret=36465901 load_stall=100603 dmiss=228032 dstall=2302423 istall=0 brmiss=117639
+X3_64K 17_CONV_2D macs=115605504 cycles=41001523 instret=36465901 load_stall=100604 dmiss=226636 dstall=2282576 istall=0 brmiss=117617
+X3_64K 18_ADD macs=0 cycles=1672454 instret=1512845 load_stall=1 dmiss=4746 dstall=58980 istall=0 brmiss=9
+X3_64K 19_PAD macs=0 cycles=88461 instret=41777 load_stall=89 dmiss=3382 dstall=46300 istall=0 brmiss=133
+X3_64K 20_CONV_2D macs=57802752 cycles=20606406 instret=18272124 load_stall=58287 dmiss=122336 dstall=1233458 istall=0 brmiss=57910
+X3_64K 21_CONV_2D macs=115605504 cycles=42169852 instret=35758476 load_stall=112674 dmiss=463764 dstall=4645950 istall=0 brmiss=64351
+X3_64K 22_CONV_2D macs=6422528 cycles=2970736 instret=2726095 load_stall=4525 dmiss=2266 dstall=28169 istall=0 brmiss=3711
+X3_64K 23_ADD macs=0 cycles=838447 instret=760205 load_stall=1 dmiss=2393 dstall=27782 istall=0 brmiss=13
+X3_64K 24_CONV_2D macs=115605504 cycles=42165841 instret=35758476 load_stall=112673 dmiss=463142 dstall=4641198 istall=0 brmiss=64356
+X3_64K 25_CONV_2D macs=115605504 cycles=42163097 instret=35758476 load_stall=112674 dmiss=463011 dstall=4638566 istall=0 brmiss=64344
+X3_64K 26_ADD macs=0 cycles=839486 instret=760205 load_stall=1 dmiss=2394 dstall=28830 istall=0 brmiss=8
+X3_64K 27_PAD macs=0 cycles=47579 instret=23951 load_stall=47 dmiss=1819 dstall=23398 istall=0 brmiss=84
+X3_64K 28_CONV_2D macs=57802752 cycles=21967696 instret=18399529 load_stall=158124 dmiss=260345 dstall=2609463 istall=0 brmiss=32061
+X3_64K 29_CONV_2D macs=115605504 cycles=47382371 instret=36399246 load_stall=312466 dmiss=961465 dstall=9620259 istall=0 brmiss=38386
+X3_64K 30_CONV_2D macs=6422528 cycles=2684890 instret=2400515 load_stall=16501 dmiss=11319 dstall=118372 istall=0 brmiss=2149
+X3_64K 31_ADD macs=0 cycles=420338 instret=383885 load_stall=1 dmiss=975 dstall=11085 istall=0 brmiss=11
+X3_64K 32_CONV_2D macs=115605504 cycles=47384132 instret=36399246 load_stall=312465 dmiss=961394 dstall=9621951 istall=0 brmiss=38393
+X3_64K 33_CONV_2D macs=115605504 cycles=47383254 instret=36399246 load_stall=312466 dmiss=961527 dstall=9621206 istall=0 brmiss=38372
+X3_64K 34_ADD macs=0 cycles=422069 instret=383885 load_stall=1 dmiss=1082 dstall=12819 istall=0 brmiss=9
+X3_64K 35_AVERAGE_POOL_2D macs=0 cycles=678199 instret=571913 load_stall=58895 dmiss=25 dstall=250 istall=496 brmiss=8445
+X3_64K 36_FULLY_CONNECTED macs=512000 cycles=854548 instret=684278 load_stall=66002 dmiss=8283 dstall=84486 istall=175 brmiss=8788
+X3_64K total macs=1814073344 cycles=729844200 instret=636546676 load_stall=2711989 dmiss=5626400 dstall=56995125 istall=1348 brmiss=1439311
+FAILURES=0   logs: /home/m114/m114062512/CA/rtl_gcc/build_run_full64_1211_141728

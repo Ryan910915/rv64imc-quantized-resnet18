@@ -1,0 +1,335 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 3
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:17:48 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+  Startpoint: dut/mdu.mdu/div.div/wreg/q_reg[16]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/div.div/wreg/q_reg[4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+  Point                                                                           Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                           0.00       0.00
+  clock network delay (ideal)                                                     0.00       0.00
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/CLK (DFFX2_RVT)                              0.00 #     0.00 r
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/Q (DFFX2_RVT)                                0.10       0.10 f
+  dut/mdu.mdu/div.div/wreg/q[16] (flopen_WIDTH64_2)                               0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/W[16] (divstep_XLEN64_3)                 0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/a[17] (adder_WIDTH65_3)            0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U121/Y (NOR2X0_RVT)                0.07       0.18 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U176/Y (OAI21X1_RVT)               0.07       0.25 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U180/Y (AOI21X1_RVT)               0.07       0.32 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U188/Y (OAI21X1_RVT)               0.08       0.40 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U204/Y (AOI21X1_RVT)               0.07       0.47 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U205/Y (OAI21X1_RVT)               0.08       0.55 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U42/Y (NBUFFX2_RVT)                0.08       0.63 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U668/Y (AOI21X1_RVT)               0.12       0.75 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U671/Y (XOR2X1_RVT)                0.08       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/y[36] (adder_WIDTH65_3)            0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/d1[36] (mux2_WIDTH64_3)      0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/U45/Y (MUX21X1_RVT)          0.06       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/y[36] (mux2_WIDTH64_3)       0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/WOut[36] (divstep_XLEN64_3)              0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/W[36] (divstep_XLEN64_2)                 0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/a[37] (adder_WIDTH65_2)            0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U52/Y (NOR2X0_RVT)                 0.07       0.96 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U45/Y (OAI21X1_RVT)                0.07       1.04 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U50/Y (AND2X1_RVT)                 0.04       1.08 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U46/Y (OR2X1_RVT)                  0.04       1.12 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U57/Y (AO21X1_RVT)                 0.04       1.17 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U1/Y (AO21X2_RVT)                  0.08       1.25 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U11/Y (AO21X1_RVT)                 0.08       1.33 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U96/Y (AOI21X1_RVT)                0.05       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/y[64] (adder_WIDTH65_2)            0.00       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/U6/Y (INVX1_RVT)                         0.04       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/s (mux2_WIDTH64_2)           0.00       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U17/Y (NBUFFX2_RVT)          0.07       1.49 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U39/Y (MUX21X1_RVT)          0.11       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/y[4] (mux2_WIDTH64_2)        0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/WOut[4] (divstep_XLEN64_2)               0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/W[4] (divstep_XLEN64_1)                  0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/a[5] (adder_WIDTH65_1)             0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U132/Y (NOR2X0_RVT)                0.07       1.67 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U141/Y (OAI21X1_RVT)               0.08       1.74 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U145/Y (AOI21X1_RVT)               0.07       1.81 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U146/Y (OAI21X1_RVT)               0.07       1.88 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U177/Y (AOI21X1_RVT)               0.08       1.96 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U208/Y (OAI21X1_RVT)               0.08       2.03 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U26/Y (AOI21X1_RVT)                0.07       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/y[64] (adder_WIDTH65_1)            0.00       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/U70/Y (INVX1_RVT)                        0.04       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/s (mux2_WIDTH64_1)           0.00       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U27/Y (NBUFFX2_RVT)          0.07       2.21 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U44/Y (MUX21X1_RVT)          0.10       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/y[8] (mux2_WIDTH64_1)        0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/WOut[8] (divstep_XLEN64_1)               0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/W[8] (divstep_XLEN64_0)                  0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/a[9] (adder_WIDTH65_0)             0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U216/Y (NOR2X0_RVT)                0.07       2.38 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U223/Y (OAI21X1_RVT)               0.08       2.46 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U227/Y (AOI21X1_RVT)               0.07       2.53 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U235/Y (OAI21X1_RVT)               0.07       2.61 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U236/Y (AOI21X1_RVT)               0.06       2.66 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U85/Y (OAI21X1_RVT)                0.08       2.74 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U16/Y (INVX1_RVT)                  0.04       2.78 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U26/Y (OA21X1_RVT)                 0.06       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/y[64] (adder_WIDTH65_0)            0.00       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/U6/Y (INVX0_RVT)                         0.03       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/s (mux2_WIDTH64_0)           0.00       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U40/Y (INVX0_RVT)            0.03       2.89 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U64/Y (NBUFFX2_RVT)          0.04       2.93 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U65/Y (INVX2_RVT)            0.07       3.00 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U69/Y (MUX21X1_RVT)          0.12       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/y[4] (mux2_WIDTH64_0)        0.00       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/WOut[4] (divstep_XLEN64_0)               0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/d0[4] (mux2_WIDTH64_5)                                 0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/U7/Y (AND2X1_RVT)                                      0.04       3.16 r
+  dut/mdu.mdu/div.div/wmux/y[4] (mux2_WIDTH64_5)                                  0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/d[4] (flopen_WIDTH64_2)                                0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/U16/Y (AO22X1_RVT)                                     0.05       3.21 r
+  dut/mdu.mdu/div.div/wreg/q_reg[4]/D (DFFX1_RVT)                                 0.01       3.22 r
+  data arrival time                                                                          3.22
+
+  clock clk (rise edge)                                                           2.00       2.00
+  clock network delay (ideal)                                                     0.00       2.00
+  dut/mdu.mdu/div.div/wreg/q_reg[4]/CLK (DFFX1_RVT)                               0.00       2.00 r
+  library setup time                                                             -0.03       1.97
+  data required time                                                                         1.97
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                         1.97
+  data arrival time                                                                         -3.22
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                          -1.25
+
+
+  Startpoint: dut/mdu.mdu/div.div/wreg/q_reg[16]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/div.div/wreg/q_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+  Point                                                                           Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                           0.00       0.00
+  clock network delay (ideal)                                                     0.00       0.00
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/CLK (DFFX2_RVT)                              0.00 #     0.00 r
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/Q (DFFX2_RVT)                                0.10       0.10 f
+  dut/mdu.mdu/div.div/wreg/q[16] (flopen_WIDTH64_2)                               0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/W[16] (divstep_XLEN64_3)                 0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/a[17] (adder_WIDTH65_3)            0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U121/Y (NOR2X0_RVT)                0.07       0.18 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U176/Y (OAI21X1_RVT)               0.07       0.25 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U180/Y (AOI21X1_RVT)               0.07       0.32 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U188/Y (OAI21X1_RVT)               0.08       0.40 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U204/Y (AOI21X1_RVT)               0.07       0.47 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U205/Y (OAI21X1_RVT)               0.08       0.55 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U42/Y (NBUFFX2_RVT)                0.08       0.63 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U668/Y (AOI21X1_RVT)               0.12       0.75 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U671/Y (XOR2X1_RVT)                0.08       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/y[36] (adder_WIDTH65_3)            0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/d1[36] (mux2_WIDTH64_3)      0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/U45/Y (MUX21X1_RVT)          0.06       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/y[36] (mux2_WIDTH64_3)       0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/WOut[36] (divstep_XLEN64_3)              0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/W[36] (divstep_XLEN64_2)                 0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/a[37] (adder_WIDTH65_2)            0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U52/Y (NOR2X0_RVT)                 0.07       0.96 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U45/Y (OAI21X1_RVT)                0.07       1.04 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U50/Y (AND2X1_RVT)                 0.04       1.08 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U46/Y (OR2X1_RVT)                  0.04       1.12 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U57/Y (AO21X1_RVT)                 0.04       1.17 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U1/Y (AO21X2_RVT)                  0.08       1.25 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U11/Y (AO21X1_RVT)                 0.08       1.33 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U96/Y (AOI21X1_RVT)                0.05       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/y[64] (adder_WIDTH65_2)            0.00       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/U6/Y (INVX1_RVT)                         0.04       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/s (mux2_WIDTH64_2)           0.00       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U17/Y (NBUFFX2_RVT)          0.07       1.49 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U39/Y (MUX21X1_RVT)          0.11       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/y[4] (mux2_WIDTH64_2)        0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/WOut[4] (divstep_XLEN64_2)               0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/W[4] (divstep_XLEN64_1)                  0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/a[5] (adder_WIDTH65_1)             0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U132/Y (NOR2X0_RVT)                0.07       1.67 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U141/Y (OAI21X1_RVT)               0.08       1.74 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U145/Y (AOI21X1_RVT)               0.07       1.81 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U146/Y (OAI21X1_RVT)               0.07       1.88 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U177/Y (AOI21X1_RVT)               0.08       1.96 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U208/Y (OAI21X1_RVT)               0.08       2.03 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U26/Y (AOI21X1_RVT)                0.07       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/y[64] (adder_WIDTH65_1)            0.00       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/U70/Y (INVX1_RVT)                        0.04       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/s (mux2_WIDTH64_1)           0.00       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U27/Y (NBUFFX2_RVT)          0.07       2.21 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U44/Y (MUX21X1_RVT)          0.10       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/y[8] (mux2_WIDTH64_1)        0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/WOut[8] (divstep_XLEN64_1)               0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/W[8] (divstep_XLEN64_0)                  0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/a[9] (adder_WIDTH65_0)             0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U216/Y (NOR2X0_RVT)                0.07       2.38 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U223/Y (OAI21X1_RVT)               0.08       2.46 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U227/Y (AOI21X1_RVT)               0.07       2.53 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U235/Y (OAI21X1_RVT)               0.07       2.61 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U236/Y (AOI21X1_RVT)               0.06       2.66 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U85/Y (OAI21X1_RVT)                0.08       2.74 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U16/Y (INVX1_RVT)                  0.04       2.78 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U26/Y (OA21X1_RVT)                 0.06       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/y[64] (adder_WIDTH65_0)            0.00       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/U6/Y (INVX0_RVT)                         0.03       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/s (mux2_WIDTH64_0)           0.00       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U40/Y (INVX0_RVT)            0.03       2.89 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U64/Y (NBUFFX2_RVT)          0.04       2.93 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U65/Y (INVX2_RVT)            0.07       3.00 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U67/Y (MUX21X1_RVT)          0.12       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/y[7] (mux2_WIDTH64_0)        0.00       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/WOut[7] (divstep_XLEN64_0)               0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/d0[7] (mux2_WIDTH64_5)                                 0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/U10/Y (AND2X1_RVT)                                     0.04       3.16 r
+  dut/mdu.mdu/div.div/wmux/y[7] (mux2_WIDTH64_5)                                  0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/d[7] (flopen_WIDTH64_2)                                0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/U18/Y (AO22X1_RVT)                                     0.05       3.21 r
+  dut/mdu.mdu/div.div/wreg/q_reg[7]/D (DFFX1_RVT)                                 0.01       3.22 r
+  data arrival time                                                                          3.22
+
+  clock clk (rise edge)                                                           2.00       2.00
+  clock network delay (ideal)                                                     0.00       2.00
+  dut/mdu.mdu/div.div/wreg/q_reg[7]/CLK (DFFX1_RVT)                               0.00       2.00 r
+  library setup time                                                             -0.03       1.97
+  data required time                                                                         1.97
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                         1.97
+  data arrival time                                                                         -3.22
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                          -1.25
+
+
+  Startpoint: dut/mdu.mdu/div.div/wreg/q_reg[16]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/div.div/wreg/q_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+  Point                                                                           Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                           0.00       0.00
+  clock network delay (ideal)                                                     0.00       0.00
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/CLK (DFFX2_RVT)                              0.00 #     0.00 r
+  dut/mdu.mdu/div.div/wreg/q_reg[16]/Q (DFFX2_RVT)                                0.10       0.10 f
+  dut/mdu.mdu/div.div/wreg/q[16] (flopen_WIDTH64_2)                               0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/W[16] (divstep_XLEN64_3)                 0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/a[17] (adder_WIDTH65_3)            0.00       0.10 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U121/Y (NOR2X0_RVT)                0.07       0.18 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U176/Y (OAI21X1_RVT)               0.07       0.25 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U180/Y (AOI21X1_RVT)               0.07       0.32 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U188/Y (OAI21X1_RVT)               0.08       0.40 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U204/Y (AOI21X1_RVT)               0.07       0.47 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U205/Y (OAI21X1_RVT)               0.08       0.55 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U42/Y (NBUFFX2_RVT)                0.08       0.63 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U668/Y (AOI21X1_RVT)               0.12       0.75 r
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/U671/Y (XOR2X1_RVT)                0.08       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wdsub/y[36] (adder_WIDTH65_3)            0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/d1[36] (mux2_WIDTH64_3)      0.00       0.83 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/U45/Y (MUX21X1_RVT)          0.06       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/wrestoremux/y[36] (mux2_WIDTH64_3)       0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[0].divstep/WOut[36] (divstep_XLEN64_3)              0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/W[36] (divstep_XLEN64_2)                 0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/a[37] (adder_WIDTH65_2)            0.00       0.90 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U52/Y (NOR2X0_RVT)                 0.07       0.96 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U45/Y (OAI21X1_RVT)                0.07       1.04 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U50/Y (AND2X1_RVT)                 0.04       1.08 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U46/Y (OR2X1_RVT)                  0.04       1.12 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U57/Y (AO21X1_RVT)                 0.04       1.17 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U1/Y (AO21X2_RVT)                  0.08       1.25 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U11/Y (AO21X1_RVT)                 0.08       1.33 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/U96/Y (AOI21X1_RVT)                0.05       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wdsub/y[64] (adder_WIDTH65_2)            0.00       1.38 r
+  dut/mdu.mdu/div.div/genblk2[1].divstep/U6/Y (INVX1_RVT)                         0.04       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/s (mux2_WIDTH64_2)           0.00       1.42 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U17/Y (NBUFFX2_RVT)          0.07       1.49 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/U39/Y (MUX21X1_RVT)          0.11       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/wrestoremux/y[4] (mux2_WIDTH64_2)        0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[1].divstep/WOut[4] (divstep_XLEN64_2)               0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/W[4] (divstep_XLEN64_1)                  0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/a[5] (adder_WIDTH65_1)             0.00       1.60 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U132/Y (NOR2X0_RVT)                0.07       1.67 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U141/Y (OAI21X1_RVT)               0.08       1.74 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U145/Y (AOI21X1_RVT)               0.07       1.81 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U146/Y (OAI21X1_RVT)               0.07       1.88 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U177/Y (AOI21X1_RVT)               0.08       1.96 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U208/Y (OAI21X1_RVT)               0.08       2.03 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/U26/Y (AOI21X1_RVT)                0.07       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wdsub/y[64] (adder_WIDTH65_1)            0.00       2.10 r
+  dut/mdu.mdu/div.div/genblk2[2].divstep/U70/Y (INVX1_RVT)                        0.04       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/s (mux2_WIDTH64_1)           0.00       2.14 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U27/Y (NBUFFX2_RVT)          0.07       2.21 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/U44/Y (MUX21X1_RVT)          0.10       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/wrestoremux/y[8] (mux2_WIDTH64_1)        0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[2].divstep/WOut[8] (divstep_XLEN64_1)               0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/W[8] (divstep_XLEN64_0)                  0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/a[9] (adder_WIDTH65_0)             0.00       2.32 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U216/Y (NOR2X0_RVT)                0.07       2.38 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U223/Y (OAI21X1_RVT)               0.08       2.46 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U227/Y (AOI21X1_RVT)               0.07       2.53 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U235/Y (OAI21X1_RVT)               0.07       2.61 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U236/Y (AOI21X1_RVT)               0.06       2.66 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U85/Y (OAI21X1_RVT)                0.08       2.74 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U16/Y (INVX1_RVT)                  0.04       2.78 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/U26/Y (OA21X1_RVT)                 0.06       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wdsub/y[64] (adder_WIDTH65_0)            0.00       2.83 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/U6/Y (INVX0_RVT)                         0.03       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/s (mux2_WIDTH64_0)           0.00       2.86 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U40/Y (INVX0_RVT)            0.03       2.89 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U64/Y (NBUFFX2_RVT)          0.04       2.93 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U65/Y (INVX2_RVT)            0.07       3.00 f
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/U68/Y (MUX21X1_RVT)          0.12       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/wrestoremux/y[5] (mux2_WIDTH64_0)        0.00       3.12 r
+  dut/mdu.mdu/div.div/genblk2[3].divstep/WOut[5] (divstep_XLEN64_0)               0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/d0[5] (mux2_WIDTH64_5)                                 0.00       3.12 r
+  dut/mdu.mdu/div.div/wmux/U8/Y (AND2X1_RVT)                                      0.04       3.16 r
+  dut/mdu.mdu/div.div/wmux/y[5] (mux2_WIDTH64_5)                                  0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/d[5] (flopen_WIDTH64_2)                                0.00       3.16 r
+  dut/mdu.mdu/div.div/wreg/U17/Y (AO22X1_RVT)                                     0.05       3.21 r
+  dut/mdu.mdu/div.div/wreg/q_reg[5]/D (DFFX1_RVT)                                 0.01       3.22 r
+  data arrival time                                                                          3.22
+
+  clock clk (rise edge)                                                           2.00       2.00
+  clock network delay (ideal)                                                     0.00       2.00
+  dut/mdu.mdu/div.div/wreg/q_reg[5]/CLK (DFFX1_RVT)                               0.00       2.00 r
+  library setup time                                                             -0.03       1.97
+  data required time                                                                         1.97
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                         1.97
+  data arrival time                                                                         -3.22
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                          -1.25
+
+
+1

@@ -1,0 +1,37 @@
+host=ws34  2026-12-10 14:59:43  patch=5b21065c
+[PASS] B0_illegal_xqmac8 (3s)
+[PASS] B0_illegal_xrequant (3s)
+[PASS] B0_illegal_xqldmac (3s)
+[PASS] X2_illegal_xqldmac (3s)
+[PASS] X2_hazard (15s)
+hazard: all pipeline cases pass
+[PASS] X2_rand1 (7s)
+random: all 3300 register checks match
+[PASS] X3_fused (26s)
+fused: timer interrupts taken=514
+fused: all cases pass
+[PASS] X3_rand4 (8s)
+random: all 3300 register checks match
+[PASS] X3_rand5 (6s)
+random: all 3300 register checks match
+[PASS] X3_rand6 (5s)
+random: all 3300 register checks match
+[PASS] X3_hazard (13s)
+hazard: all pipeline cases pass
+[PASS] X3_rand1 (5s)
+random: all 3300 register checks match
+[PASS] X3_user_xqmac8 (10s)
+[PASS] X3_user_xrequant (50s)
+[PASS] X2_block_X2 (58s)
+OP conv1 macs=1327104 cycles=683609 instret=637502 load_stall=787 dmiss=3536 dstall=40650 istall=333 brmiss=468
+OP conv2 macs=589824 cycles=322853 instret=299460 load_stall=332 dmiss=1898 dstall=21055 istall=10 brmiss=210
+OP add macs=0 cycles=27344 instret=25479 load_stall=2 dmiss=69 dstall=952 istall=80 brmiss=30
+OP fc macs=32768 cycles=64324 instret=55292 load_stall=1419 dmiss=545 dstall=6460 istall=198 brmiss=347
+OP block macs=1916928 cycles=1033806 instret=962441 load_stall=1121 dmiss=5503 dstall=62657 istall=423 brmiss=708
+[PASS] X3_block_X3 (44s)
+OP conv1 macs=1327104 cycles=525809 instret=475657 load_stall=3112 dmiss=3534 dstall=40638 istall=310 brmiss=445
+OP conv2 macs=589824 cycles=252775 instret=227553 load_stall=1375 dmiss=1897 dstall=21036 istall=0 brmiss=199
+OP add macs=0 cycles=27360 instret=25478 load_stall=4 dmiss=69 dstall=952 istall=100 brmiss=28
+OP fc macs=32768 cycles=59138 instret=51198 load_stall=345 dmiss=546 dstall=6480 istall=170 brmiss=340
+OP block macs=1916928 cycles=805944 instret=728688 load_stall=4491 dmiss=5500 dstall=62626 istall=410 brmiss=672
+FAILURES=0   logs: /home/m114/m114062512/CA/x3_rtl/build_verify_1210_145943

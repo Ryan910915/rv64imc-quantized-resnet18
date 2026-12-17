@@ -1,0 +1,14 @@
+_start
+finish
+trap_entry
+main
+ck
+ps
+px
+tohost
+__bss_start
+mem
+big
+bad
+__bss_end
+__stack_top

@@ -1,0 +1,30 @@
+host=ws34  2026-12-10 14:09:11  patch=c9ec1c8a
+[PASS] B0 smoke (4s)
+dot4096 acc=30743 cycles=41021 instret=32783 load_stall=4096 dmiss=0 dstall=0
+[PASS] B0 illegal_xqmac8 (1s)
+[PASS] B0 illegal_xrequant (0s)
+[PASS] X1 user_xqmac8 (9s)
+[PASS] X1 illegal_xrequant (1s)
+[PASS] X2 smoke (4s)
+dot4096 acc=30743 cycles=41021 instret=32783 load_stall=4096 dmiss=0 dstall=0
+[PASS] X2 hazard (12s)
+hazard: all pipeline cases pass
+[PASS] X2 rand1 (4s)
+random: all 3300 register checks match
+[PASS] X2 rand2 (5s)
+random: all 3300 register checks match
+[PASS] X2 rand3 (6s)
+random: all 3300 register checks match
+[PASS] X2 user_xqmac8 (9s)
+[PASS] X2 bench (10s)
+BENCH dot_scalar elems=4096 cycles=36905 instret=28689 load_stall=4096 dmiss=0 dstall=0
+BENCH dot_scalar_unroll4 elems=4096 cycles=19520 instret=19472 load_stall=0 dmiss=0 dstall=0
+BENCH dot_xqmac8 elems=4096 cycles=4663 instret=4625 load_stall=0 dmiss=0 dstall=0
+BENCH dot_xqmac8_unroll8 elems=4096 cycles=2116 instret=1745 load_stall=0 dmiss=0 dstall=0
+BENCH requant_software elems=1024 cycles=32902 instret=30390 load_stall=1024 dmiss=0 dstall=0
+BENCH requant_xrequant elems=1024 cycles=8337 instret=6158 load_stall=1024 dmiss=5 dstall=100
+[PASS] X2 user_xrequant (49s)
+[PASS] DC elaborate X2
+XQ_CELLS dut/mdu.mdu/xq.xqmac.xqmac8 dut/mdu.mdu/xq.xreq.xrequant
+--- SAED32:
+FAILURES=0

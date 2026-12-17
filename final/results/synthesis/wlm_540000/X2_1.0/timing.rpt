@@ -1,0 +1,747 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Thu Dec 10 20:34:16 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+  Startpoint: dut/ifu/Spill.spill/CurrState_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][124]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                                                                   Incr       Path
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                                                                   0.00       0.00
+  clock network delay (ideal)                                                                                             0.00       0.00
+  dut/ifu/Spill.spill/CurrState_reg[0]/CLK (DFFX2_RVT)                                                                    0.00 #     0.00 r
+  dut/ifu/Spill.spill/CurrState_reg[0]/Q (DFFX2_RVT)                                                                      0.10       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/s (mux2_WIDTH64_23)                                                                      0.00       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/U3/Y (NBUFFX2_RVT)                                                                       0.41       0.51 r
+  dut/ifu/Spill.spill/pcspillmux/U58/Y (NBUFFX2_RVT)                                                                      0.20       0.71 r
+  dut/ifu/Spill.spill/pcspillmux/U2/Y (NBUFFX2_RVT)                                                                       0.27       0.98 r
+  dut/ifu/Spill.spill/pcspillmux/U71/Y (MUX21X1_RVT)                                                                      0.38       1.35 f
+  dut/ifu/Spill.spill/pcspillmux/y[55] (mux2_WIDTH64_23)                                                                  0.00       1.35 f
+  dut/ifu/Spill.spill/PCSpillF[55] (spill__047949)                                                                        0.00       1.35 f
+  dut/ifu/immu.immu/VAdr[55] (mmu_32_1_047949)                                                                            0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/d0[43] (mux2_WIDTH44_1)                                                                    0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/U14/Y (INVX1_RVT)                                                                          0.21       1.56 r
+  dut/ifu/immu.immu/addressmux/U13/Y (INVX1_RVT)                                                                          0.23       1.80 f
+  dut/ifu/immu.immu/addressmux/y[43] (mux2_WIDTH44_1)                                                                     0.00       1.80 f
+  dut/ifu/immu.immu/PhysicalAddress[55] (mmu_32_1_047949)                                                                 0.00       1.80 f
+  dut/ifu/bus.icache.icache/PAdr[55] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                              0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/PAdr[55] (cacheway_56_8_512_47_6_3_1_047949)                                     0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U122/Y (XOR2X1_RVT)                                                              1.00       2.79 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U86/Y (OR4X1_RVT)                                                                0.22       3.01 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U70/Y (NOR2X0_RVT)                                                               0.22       3.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U68/Y (AND4X1_RVT)                                                               0.18       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/d0[0] (mux2_WIDTH1_1)                                  0.00       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/U1/Y (OR2X2_RVT)                                       0.20       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/y[0] (mux2_WIDTH1_1)                                   0.00       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U159/Y (INVX0_RVT)                                                               0.24       3.85 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U19/Y (NBUFFX2_RVT)                                                              0.19       4.05 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U28/Y (NBUFFX2_RVT)                                                              0.20       4.24 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U157/Y (INVX1_RVT)                                                               0.28       4.52 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U774/Y (AND2X1_RVT)                                                              0.23       4.75 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/ReadDataLineWay[321] (cacheway_56_8_512_47_6_3_1_047949)                         0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/a[0][321] (or_rows_ROWS1_COLS512_1)                                             0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U11/Y (INVX1_RVT)                                                               0.20       4.96 r
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U18/Y (INVX1_RVT)                                                               0.21       5.16 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/y[321] (or_rows_ROWS1_COLS512_1)                                                0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/d0[321] (mux2_WIDTH512_1)                                                      0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/U213/Y (MUX21X1_RVT)                                                           0.17       5.34 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/y[321] (mux2_WIDTH512_1)                                                       0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataLine[321] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)      0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U140/Y (AND2X1_RVT)                                                          0.17       5.51 f
+  dut/ifu/bus.icache.icache/subcachelineread/U143/Y (NOR4X1_RVT)                                                          0.21       5.72 r
+  dut/ifu/bus.icache.icache/subcachelineread/U144/Y (NOR2X0_RVT)                                                          0.25       5.97 f
+  dut/ifu/bus.icache.icache/subcachelineread/U149/Y (OR3X1_RVT)                                                           0.18       6.14 f
+  dut/ifu/bus.icache.icache/subcachelineread/U150/Y (OR3X1_RVT)                                                           0.19       6.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U7/Y (OR4X2_RVT)                                                             0.21       6.55 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataWord[1] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)        0.00       6.55 f
+  dut/ifu/bus.icache.icache/ReadDataWord[1] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                       0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/d0[1] (mux3_WIDTH32)                                                                 0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/U4/Y (MUX21X1_RVT)                                                                   0.17       6.73 f
+  dut/ifu/bus.icache.UnCachedDataMux/y[1] (mux3_WIDTH32)                                                                  0.00       6.73 f
+  dut/ifu/Spill.spill/InstrRawF[1] (spill__047949)                                                                        0.00       6.73 f
+  dut/ifu/Spill.spill/U7/Y (INVX0_RVT)                                                                                    0.19       6.92 r
+  dut/ifu/Spill.spill/U8/Y (OR3X1_RVT)                                                                                    0.19       7.11 r
+  dut/ifu/Spill.spill/U40/Y (OAI21X1_RVT)                                                                                 0.20       7.31 f
+  dut/ifu/Spill.spill/SelSpillNextF (spill__047949)                                                                       0.00       7.31 f
+  dut/ifu/U1008/Y (OR2X1_RVT)                                                                                             0.24       7.55 f
+  dut/ifu/IFUStallF (ifu__047949)                                                                                         0.00       7.55 f
+  dut/hzu/IFUStallF (hazard)                                                                                              0.00       7.55 f
+  dut/hzu/U4/Y (INVX0_RVT)                                                                                                0.16       7.71 r
+  dut/hzu/U5/Y (OR3X1_RVT)                                                                                                0.20       7.91 r
+  dut/hzu/U8/Y (NAND2X0_RVT)                                                                                              0.17       8.07 f
+  dut/hzu/StallM (hazard)                                                                                                 0.00       8.07 f
+  dut/mdu.mdu/StallM (mdu__047949)                                                                                        0.00       8.07 f
+  dut/mdu.mdu/div.div/StallM (div__047949)                                                                                0.00       8.07 f
+  dut/mdu.mdu/div.div/U11/Y (OAI21X2_RVT)                                                                                 0.23       8.30 r
+  dut/mdu.mdu/div.div/DivBusyE (div__047949)                                                                              0.00       8.30 r
+  dut/mdu.mdu/DivBusyE (mdu__047949)                                                                                      0.00       8.30 r
+  dut/hzu/DivBusyE (hazard)                                                                                               0.00       8.30 r
+  dut/hzu/U24/Y (OAI21X2_RVT)                                                                                             0.29       8.59 f
+  dut/hzu/FlushE (hazard)                                                                                                 0.00       8.59 f
+  dut/ifu/FlushE (ifu__047949)                                                                                            0.00       8.59 f
+  dut/ifu/bpred.bpred/FlushE (bpred__047949)                                                                              0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/FlushE (gshare_64_5_047949)                                        0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U71/Y (NOR4X1_RVT)                                                 0.31       8.89 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U72/Y (AND2X1_RVT)                                                 0.23       9.13 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U115/Y (OR2X2_RVT)                                                 0.22       9.34 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/BPDirF[1] (gshare_64_5_047949)                                     0.00       9.34 r
+  dut/ifu/bpred.bpred/U5/Y (OR2X1_RVT)                                                                                    0.21       9.56 r
+  dut/ifu/bpred.bpred/U73/Y (AND2X1_RVT)                                                                                  0.17       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/s (mux2_WIDTH64_20)                                                                0.00       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U4/Y (INVX0_RVT)                                                                   0.24       9.97 f
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U23/Y (OAI22X1_RVT)                                                                0.25      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/y[6] (mux2_WIDTH64_20)                                                             0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/d0[6] (mux2_WIDTH64_19)                                                            0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U2/Y (OR2X1_RVT)                                                                   0.18      10.40 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U5/Y (AND2X1_RVT)                                                                  0.17      10.56 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/y[6] (mux2_WIDTH64_19)                                                             0.00      10.56 r
+  dut/ifu/bpred.bpred/PC1NextF[6] (bpred__047949)                                                                         0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/d0[6] (mux2_WIDTH64_28)                                                                          0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/U7/Y (OR2X2_RVT)                                                                                 0.20      10.77 r
+  dut/ifu/genblk5.pcmux2/U5/Y (AND2X1_RVT)                                                                                0.18      10.94 r
+  dut/ifu/genblk5.pcmux2/y[6] (mux2_WIDTH64_28)                                                                           0.00      10.94 r
+  dut/ifu/pcmux3/d0[6] (mux3_WIDTH64_8)                                                                                   0.00      10.94 r
+  dut/ifu/pcmux3/U4/Y (OR2X1_RVT)                                                                                         0.18      11.13 r
+  dut/ifu/pcmux3/U3/Y (AND2X1_RVT)                                                                                        0.16      11.29 r
+  dut/ifu/pcmux3/y[6] (mux3_WIDTH64_8)                                                                                    0.00      11.29 r
+  dut/ifu/pcresetmux/d0[6] (mux2_WIDTH64_27)                                                                              0.00      11.29 r
+  dut/ifu/pcresetmux/U8/Y (AND2X1_RVT)                                                                                    0.17      11.46 r
+  dut/ifu/pcresetmux/y[6] (mux2_WIDTH64_27)                                                                               0.00      11.46 r
+  dut/ifu/Spill.spill/PCNextF[6] (spill__047949)                                                                          0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/d0[6] (mux2_WIDTH64_24)                                                              0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/U7/Y (OR2X1_RVT)                                                                     0.21      11.67 r
+  dut/ifu/Spill.spill/pcnextspillmux/U8/Y (AND2X1_RVT)                                                                    0.17      11.84 r
+  dut/ifu/Spill.spill/pcnextspillmux/y[6] (mux2_WIDTH64_24)                                                               0.00      11.84 r
+  dut/ifu/Spill.spill/PCSpillNextF[6] (spill__047949)                                                                     0.00      11.84 r
+  dut/ifu/bus.icache.icache/NextSet[6] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                            0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/d0[0] (mux3_WIDTH3_5)                                                           0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/U1/Y (AO22X1_RVT)                                                               0.22      12.06 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/y[0] (mux3_WIDTH3_5)                                                            0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/CacheSetData[0] (cacheway_56_8_512_47_6_3_1_047949)                              0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/addr[0] (ram1p1rwe_0_8_128_1)                       0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U68/Y (NBUFFX2_RVT)                                 0.38      12.44 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U59/Y (OR2X2_RVT)                                   0.24      12.69 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U5/Y (NOR2X2_RVT)                                   0.27      12.96 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U72/Y (NBUFFX2_RVT)                                 0.26      13.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U73/Y (NBUFFX2_RVT)                                 0.25      13.48 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U78/Y (MUX21X1_RVT)                                 0.66      14.14 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][124]/D (DFFX1_RVT)                   0.14      14.28 r
+  data arrival time                                                                                                                 14.28
+
+  clock clk (rise edge)                                                                                                   1.00       1.00
+  clock network delay (ideal)                                                                                             0.00       1.00
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][124]/CLK (DFFX1_RVT)                 0.00       1.00 r
+  library setup time                                                                                                     -0.03       0.97
+  data required time                                                                                                                 0.97
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                 0.97
+  data arrival time                                                                                                                -14.28
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                                                                 -13.31
+
+
+  Startpoint: dut/ifu/Spill.spill/CurrState_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][123]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                                                                   Incr       Path
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                                                                   0.00       0.00
+  clock network delay (ideal)                                                                                             0.00       0.00
+  dut/ifu/Spill.spill/CurrState_reg[0]/CLK (DFFX2_RVT)                                                                    0.00 #     0.00 r
+  dut/ifu/Spill.spill/CurrState_reg[0]/Q (DFFX2_RVT)                                                                      0.10       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/s (mux2_WIDTH64_23)                                                                      0.00       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/U3/Y (NBUFFX2_RVT)                                                                       0.41       0.51 r
+  dut/ifu/Spill.spill/pcspillmux/U58/Y (NBUFFX2_RVT)                                                                      0.20       0.71 r
+  dut/ifu/Spill.spill/pcspillmux/U2/Y (NBUFFX2_RVT)                                                                       0.27       0.98 r
+  dut/ifu/Spill.spill/pcspillmux/U71/Y (MUX21X1_RVT)                                                                      0.38       1.35 f
+  dut/ifu/Spill.spill/pcspillmux/y[55] (mux2_WIDTH64_23)                                                                  0.00       1.35 f
+  dut/ifu/Spill.spill/PCSpillF[55] (spill__047949)                                                                        0.00       1.35 f
+  dut/ifu/immu.immu/VAdr[55] (mmu_32_1_047949)                                                                            0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/d0[43] (mux2_WIDTH44_1)                                                                    0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/U14/Y (INVX1_RVT)                                                                          0.21       1.56 r
+  dut/ifu/immu.immu/addressmux/U13/Y (INVX1_RVT)                                                                          0.23       1.80 f
+  dut/ifu/immu.immu/addressmux/y[43] (mux2_WIDTH44_1)                                                                     0.00       1.80 f
+  dut/ifu/immu.immu/PhysicalAddress[55] (mmu_32_1_047949)                                                                 0.00       1.80 f
+  dut/ifu/bus.icache.icache/PAdr[55] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                              0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/PAdr[55] (cacheway_56_8_512_47_6_3_1_047949)                                     0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U122/Y (XOR2X1_RVT)                                                              1.00       2.79 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U86/Y (OR4X1_RVT)                                                                0.22       3.01 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U70/Y (NOR2X0_RVT)                                                               0.22       3.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U68/Y (AND4X1_RVT)                                                               0.18       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/d0[0] (mux2_WIDTH1_1)                                  0.00       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/U1/Y (OR2X2_RVT)                                       0.20       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/y[0] (mux2_WIDTH1_1)                                   0.00       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U159/Y (INVX0_RVT)                                                               0.24       3.85 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U19/Y (NBUFFX2_RVT)                                                              0.19       4.05 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U28/Y (NBUFFX2_RVT)                                                              0.20       4.24 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U157/Y (INVX1_RVT)                                                               0.28       4.52 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U774/Y (AND2X1_RVT)                                                              0.23       4.75 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/ReadDataLineWay[321] (cacheway_56_8_512_47_6_3_1_047949)                         0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/a[0][321] (or_rows_ROWS1_COLS512_1)                                             0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U11/Y (INVX1_RVT)                                                               0.20       4.96 r
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U18/Y (INVX1_RVT)                                                               0.21       5.16 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/y[321] (or_rows_ROWS1_COLS512_1)                                                0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/d0[321] (mux2_WIDTH512_1)                                                      0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/U213/Y (MUX21X1_RVT)                                                           0.17       5.34 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/y[321] (mux2_WIDTH512_1)                                                       0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataLine[321] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)      0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U140/Y (AND2X1_RVT)                                                          0.17       5.51 f
+  dut/ifu/bus.icache.icache/subcachelineread/U143/Y (NOR4X1_RVT)                                                          0.21       5.72 r
+  dut/ifu/bus.icache.icache/subcachelineread/U144/Y (NOR2X0_RVT)                                                          0.25       5.97 f
+  dut/ifu/bus.icache.icache/subcachelineread/U149/Y (OR3X1_RVT)                                                           0.18       6.14 f
+  dut/ifu/bus.icache.icache/subcachelineread/U150/Y (OR3X1_RVT)                                                           0.19       6.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U7/Y (OR4X2_RVT)                                                             0.21       6.55 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataWord[1] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)        0.00       6.55 f
+  dut/ifu/bus.icache.icache/ReadDataWord[1] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                       0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/d0[1] (mux3_WIDTH32)                                                                 0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/U4/Y (MUX21X1_RVT)                                                                   0.17       6.73 f
+  dut/ifu/bus.icache.UnCachedDataMux/y[1] (mux3_WIDTH32)                                                                  0.00       6.73 f
+  dut/ifu/Spill.spill/InstrRawF[1] (spill__047949)                                                                        0.00       6.73 f
+  dut/ifu/Spill.spill/U7/Y (INVX0_RVT)                                                                                    0.19       6.92 r
+  dut/ifu/Spill.spill/U8/Y (OR3X1_RVT)                                                                                    0.19       7.11 r
+  dut/ifu/Spill.spill/U40/Y (OAI21X1_RVT)                                                                                 0.20       7.31 f
+  dut/ifu/Spill.spill/SelSpillNextF (spill__047949)                                                                       0.00       7.31 f
+  dut/ifu/U1008/Y (OR2X1_RVT)                                                                                             0.24       7.55 f
+  dut/ifu/IFUStallF (ifu__047949)                                                                                         0.00       7.55 f
+  dut/hzu/IFUStallF (hazard)                                                                                              0.00       7.55 f
+  dut/hzu/U4/Y (INVX0_RVT)                                                                                                0.16       7.71 r
+  dut/hzu/U5/Y (OR3X1_RVT)                                                                                                0.20       7.91 r
+  dut/hzu/U8/Y (NAND2X0_RVT)                                                                                              0.17       8.07 f
+  dut/hzu/StallM (hazard)                                                                                                 0.00       8.07 f
+  dut/mdu.mdu/StallM (mdu__047949)                                                                                        0.00       8.07 f
+  dut/mdu.mdu/div.div/StallM (div__047949)                                                                                0.00       8.07 f
+  dut/mdu.mdu/div.div/U11/Y (OAI21X2_RVT)                                                                                 0.23       8.30 r
+  dut/mdu.mdu/div.div/DivBusyE (div__047949)                                                                              0.00       8.30 r
+  dut/mdu.mdu/DivBusyE (mdu__047949)                                                                                      0.00       8.30 r
+  dut/hzu/DivBusyE (hazard)                                                                                               0.00       8.30 r
+  dut/hzu/U24/Y (OAI21X2_RVT)                                                                                             0.29       8.59 f
+  dut/hzu/FlushE (hazard)                                                                                                 0.00       8.59 f
+  dut/ifu/FlushE (ifu__047949)                                                                                            0.00       8.59 f
+  dut/ifu/bpred.bpred/FlushE (bpred__047949)                                                                              0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/FlushE (gshare_64_5_047949)                                        0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U71/Y (NOR4X1_RVT)                                                 0.31       8.89 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U72/Y (AND2X1_RVT)                                                 0.23       9.13 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U115/Y (OR2X2_RVT)                                                 0.22       9.34 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/BPDirF[1] (gshare_64_5_047949)                                     0.00       9.34 r
+  dut/ifu/bpred.bpred/U5/Y (OR2X1_RVT)                                                                                    0.21       9.56 r
+  dut/ifu/bpred.bpred/U73/Y (AND2X1_RVT)                                                                                  0.17       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/s (mux2_WIDTH64_20)                                                                0.00       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U4/Y (INVX0_RVT)                                                                   0.24       9.97 f
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U23/Y (OAI22X1_RVT)                                                                0.25      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/y[6] (mux2_WIDTH64_20)                                                             0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/d0[6] (mux2_WIDTH64_19)                                                            0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U2/Y (OR2X1_RVT)                                                                   0.18      10.40 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U5/Y (AND2X1_RVT)                                                                  0.17      10.56 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/y[6] (mux2_WIDTH64_19)                                                             0.00      10.56 r
+  dut/ifu/bpred.bpred/PC1NextF[6] (bpred__047949)                                                                         0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/d0[6] (mux2_WIDTH64_28)                                                                          0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/U7/Y (OR2X2_RVT)                                                                                 0.20      10.77 r
+  dut/ifu/genblk5.pcmux2/U5/Y (AND2X1_RVT)                                                                                0.18      10.94 r
+  dut/ifu/genblk5.pcmux2/y[6] (mux2_WIDTH64_28)                                                                           0.00      10.94 r
+  dut/ifu/pcmux3/d0[6] (mux3_WIDTH64_8)                                                                                   0.00      10.94 r
+  dut/ifu/pcmux3/U4/Y (OR2X1_RVT)                                                                                         0.18      11.13 r
+  dut/ifu/pcmux3/U3/Y (AND2X1_RVT)                                                                                        0.16      11.29 r
+  dut/ifu/pcmux3/y[6] (mux3_WIDTH64_8)                                                                                    0.00      11.29 r
+  dut/ifu/pcresetmux/d0[6] (mux2_WIDTH64_27)                                                                              0.00      11.29 r
+  dut/ifu/pcresetmux/U8/Y (AND2X1_RVT)                                                                                    0.17      11.46 r
+  dut/ifu/pcresetmux/y[6] (mux2_WIDTH64_27)                                                                               0.00      11.46 r
+  dut/ifu/Spill.spill/PCNextF[6] (spill__047949)                                                                          0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/d0[6] (mux2_WIDTH64_24)                                                              0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/U7/Y (OR2X1_RVT)                                                                     0.21      11.67 r
+  dut/ifu/Spill.spill/pcnextspillmux/U8/Y (AND2X1_RVT)                                                                    0.17      11.84 r
+  dut/ifu/Spill.spill/pcnextspillmux/y[6] (mux2_WIDTH64_24)                                                               0.00      11.84 r
+  dut/ifu/Spill.spill/PCSpillNextF[6] (spill__047949)                                                                     0.00      11.84 r
+  dut/ifu/bus.icache.icache/NextSet[6] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                            0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/d0[0] (mux3_WIDTH3_5)                                                           0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/U1/Y (AO22X1_RVT)                                                               0.22      12.06 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/y[0] (mux3_WIDTH3_5)                                                            0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/CacheSetData[0] (cacheway_56_8_512_47_6_3_1_047949)                              0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/addr[0] (ram1p1rwe_0_8_128_1)                       0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U68/Y (NBUFFX2_RVT)                                 0.38      12.44 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U59/Y (OR2X2_RVT)                                   0.24      12.69 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U5/Y (NOR2X2_RVT)                                   0.27      12.96 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U72/Y (NBUFFX2_RVT)                                 0.26      13.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U73/Y (NBUFFX2_RVT)                                 0.25      13.48 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U79/Y (MUX21X1_RVT)                                 0.66      14.14 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][123]/D (DFFX1_RVT)                   0.14      14.28 r
+  data arrival time                                                                                                                 14.28
+
+  clock clk (rise edge)                                                                                                   1.00       1.00
+  clock network delay (ideal)                                                                                             0.00       1.00
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][123]/CLK (DFFX1_RVT)                 0.00       1.00 r
+  library setup time                                                                                                     -0.03       0.97
+  data required time                                                                                                                 0.97
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                 0.97
+  data arrival time                                                                                                                -14.28
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                                                                 -13.31
+
+
+  Startpoint: dut/ifu/Spill.spill/CurrState_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][122]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                                                                   Incr       Path
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                                                                   0.00       0.00
+  clock network delay (ideal)                                                                                             0.00       0.00
+  dut/ifu/Spill.spill/CurrState_reg[0]/CLK (DFFX2_RVT)                                                                    0.00 #     0.00 r
+  dut/ifu/Spill.spill/CurrState_reg[0]/Q (DFFX2_RVT)                                                                      0.10       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/s (mux2_WIDTH64_23)                                                                      0.00       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/U3/Y (NBUFFX2_RVT)                                                                       0.41       0.51 r
+  dut/ifu/Spill.spill/pcspillmux/U58/Y (NBUFFX2_RVT)                                                                      0.20       0.71 r
+  dut/ifu/Spill.spill/pcspillmux/U2/Y (NBUFFX2_RVT)                                                                       0.27       0.98 r
+  dut/ifu/Spill.spill/pcspillmux/U71/Y (MUX21X1_RVT)                                                                      0.38       1.35 f
+  dut/ifu/Spill.spill/pcspillmux/y[55] (mux2_WIDTH64_23)                                                                  0.00       1.35 f
+  dut/ifu/Spill.spill/PCSpillF[55] (spill__047949)                                                                        0.00       1.35 f
+  dut/ifu/immu.immu/VAdr[55] (mmu_32_1_047949)                                                                            0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/d0[43] (mux2_WIDTH44_1)                                                                    0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/U14/Y (INVX1_RVT)                                                                          0.21       1.56 r
+  dut/ifu/immu.immu/addressmux/U13/Y (INVX1_RVT)                                                                          0.23       1.80 f
+  dut/ifu/immu.immu/addressmux/y[43] (mux2_WIDTH44_1)                                                                     0.00       1.80 f
+  dut/ifu/immu.immu/PhysicalAddress[55] (mmu_32_1_047949)                                                                 0.00       1.80 f
+  dut/ifu/bus.icache.icache/PAdr[55] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                              0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/PAdr[55] (cacheway_56_8_512_47_6_3_1_047949)                                     0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U122/Y (XOR2X1_RVT)                                                              1.00       2.79 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U86/Y (OR4X1_RVT)                                                                0.22       3.01 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U70/Y (NOR2X0_RVT)                                                               0.22       3.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U68/Y (AND4X1_RVT)                                                               0.18       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/d0[0] (mux2_WIDTH1_1)                                  0.00       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/U1/Y (OR2X2_RVT)                                       0.20       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/y[0] (mux2_WIDTH1_1)                                   0.00       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U159/Y (INVX0_RVT)                                                               0.24       3.85 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U19/Y (NBUFFX2_RVT)                                                              0.19       4.05 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U28/Y (NBUFFX2_RVT)                                                              0.20       4.24 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U157/Y (INVX1_RVT)                                                               0.28       4.52 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U774/Y (AND2X1_RVT)                                                              0.23       4.75 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/ReadDataLineWay[321] (cacheway_56_8_512_47_6_3_1_047949)                         0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/a[0][321] (or_rows_ROWS1_COLS512_1)                                             0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U11/Y (INVX1_RVT)                                                               0.20       4.96 r
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U18/Y (INVX1_RVT)                                                               0.21       5.16 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/y[321] (or_rows_ROWS1_COLS512_1)                                                0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/d0[321] (mux2_WIDTH512_1)                                                      0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/U213/Y (MUX21X1_RVT)                                                           0.17       5.34 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/y[321] (mux2_WIDTH512_1)                                                       0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataLine[321] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)      0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U140/Y (AND2X1_RVT)                                                          0.17       5.51 f
+  dut/ifu/bus.icache.icache/subcachelineread/U143/Y (NOR4X1_RVT)                                                          0.21       5.72 r
+  dut/ifu/bus.icache.icache/subcachelineread/U144/Y (NOR2X0_RVT)                                                          0.25       5.97 f
+  dut/ifu/bus.icache.icache/subcachelineread/U149/Y (OR3X1_RVT)                                                           0.18       6.14 f
+  dut/ifu/bus.icache.icache/subcachelineread/U150/Y (OR3X1_RVT)                                                           0.19       6.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U7/Y (OR4X2_RVT)                                                             0.21       6.55 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataWord[1] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)        0.00       6.55 f
+  dut/ifu/bus.icache.icache/ReadDataWord[1] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                       0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/d0[1] (mux3_WIDTH32)                                                                 0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/U4/Y (MUX21X1_RVT)                                                                   0.17       6.73 f
+  dut/ifu/bus.icache.UnCachedDataMux/y[1] (mux3_WIDTH32)                                                                  0.00       6.73 f
+  dut/ifu/Spill.spill/InstrRawF[1] (spill__047949)                                                                        0.00       6.73 f
+  dut/ifu/Spill.spill/U7/Y (INVX0_RVT)                                                                                    0.19       6.92 r
+  dut/ifu/Spill.spill/U8/Y (OR3X1_RVT)                                                                                    0.19       7.11 r
+  dut/ifu/Spill.spill/U40/Y (OAI21X1_RVT)                                                                                 0.20       7.31 f
+  dut/ifu/Spill.spill/SelSpillNextF (spill__047949)                                                                       0.00       7.31 f
+  dut/ifu/U1008/Y (OR2X1_RVT)                                                                                             0.24       7.55 f
+  dut/ifu/IFUStallF (ifu__047949)                                                                                         0.00       7.55 f
+  dut/hzu/IFUStallF (hazard)                                                                                              0.00       7.55 f
+  dut/hzu/U4/Y (INVX0_RVT)                                                                                                0.16       7.71 r
+  dut/hzu/U5/Y (OR3X1_RVT)                                                                                                0.20       7.91 r
+  dut/hzu/U8/Y (NAND2X0_RVT)                                                                                              0.17       8.07 f
+  dut/hzu/StallM (hazard)                                                                                                 0.00       8.07 f
+  dut/mdu.mdu/StallM (mdu__047949)                                                                                        0.00       8.07 f
+  dut/mdu.mdu/div.div/StallM (div__047949)                                                                                0.00       8.07 f
+  dut/mdu.mdu/div.div/U11/Y (OAI21X2_RVT)                                                                                 0.23       8.30 r
+  dut/mdu.mdu/div.div/DivBusyE (div__047949)                                                                              0.00       8.30 r
+  dut/mdu.mdu/DivBusyE (mdu__047949)                                                                                      0.00       8.30 r
+  dut/hzu/DivBusyE (hazard)                                                                                               0.00       8.30 r
+  dut/hzu/U24/Y (OAI21X2_RVT)                                                                                             0.29       8.59 f
+  dut/hzu/FlushE (hazard)                                                                                                 0.00       8.59 f
+  dut/ifu/FlushE (ifu__047949)                                                                                            0.00       8.59 f
+  dut/ifu/bpred.bpred/FlushE (bpred__047949)                                                                              0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/FlushE (gshare_64_5_047949)                                        0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U71/Y (NOR4X1_RVT)                                                 0.31       8.89 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U72/Y (AND2X1_RVT)                                                 0.23       9.13 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U115/Y (OR2X2_RVT)                                                 0.22       9.34 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/BPDirF[1] (gshare_64_5_047949)                                     0.00       9.34 r
+  dut/ifu/bpred.bpred/U5/Y (OR2X1_RVT)                                                                                    0.21       9.56 r
+  dut/ifu/bpred.bpred/U73/Y (AND2X1_RVT)                                                                                  0.17       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/s (mux2_WIDTH64_20)                                                                0.00       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U4/Y (INVX0_RVT)                                                                   0.24       9.97 f
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U23/Y (OAI22X1_RVT)                                                                0.25      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/y[6] (mux2_WIDTH64_20)                                                             0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/d0[6] (mux2_WIDTH64_19)                                                            0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U2/Y (OR2X1_RVT)                                                                   0.18      10.40 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U5/Y (AND2X1_RVT)                                                                  0.17      10.56 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/y[6] (mux2_WIDTH64_19)                                                             0.00      10.56 r
+  dut/ifu/bpred.bpred/PC1NextF[6] (bpred__047949)                                                                         0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/d0[6] (mux2_WIDTH64_28)                                                                          0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/U7/Y (OR2X2_RVT)                                                                                 0.20      10.77 r
+  dut/ifu/genblk5.pcmux2/U5/Y (AND2X1_RVT)                                                                                0.18      10.94 r
+  dut/ifu/genblk5.pcmux2/y[6] (mux2_WIDTH64_28)                                                                           0.00      10.94 r
+  dut/ifu/pcmux3/d0[6] (mux3_WIDTH64_8)                                                                                   0.00      10.94 r
+  dut/ifu/pcmux3/U4/Y (OR2X1_RVT)                                                                                         0.18      11.13 r
+  dut/ifu/pcmux3/U3/Y (AND2X1_RVT)                                                                                        0.16      11.29 r
+  dut/ifu/pcmux3/y[6] (mux3_WIDTH64_8)                                                                                    0.00      11.29 r
+  dut/ifu/pcresetmux/d0[6] (mux2_WIDTH64_27)                                                                              0.00      11.29 r
+  dut/ifu/pcresetmux/U8/Y (AND2X1_RVT)                                                                                    0.17      11.46 r
+  dut/ifu/pcresetmux/y[6] (mux2_WIDTH64_27)                                                                               0.00      11.46 r
+  dut/ifu/Spill.spill/PCNextF[6] (spill__047949)                                                                          0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/d0[6] (mux2_WIDTH64_24)                                                              0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/U7/Y (OR2X1_RVT)                                                                     0.21      11.67 r
+  dut/ifu/Spill.spill/pcnextspillmux/U8/Y (AND2X1_RVT)                                                                    0.17      11.84 r
+  dut/ifu/Spill.spill/pcnextspillmux/y[6] (mux2_WIDTH64_24)                                                               0.00      11.84 r
+  dut/ifu/Spill.spill/PCSpillNextF[6] (spill__047949)                                                                     0.00      11.84 r
+  dut/ifu/bus.icache.icache/NextSet[6] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                            0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/d0[0] (mux3_WIDTH3_5)                                                           0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/U1/Y (AO22X1_RVT)                                                               0.22      12.06 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/y[0] (mux3_WIDTH3_5)                                                            0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/CacheSetData[0] (cacheway_56_8_512_47_6_3_1_047949)                              0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/addr[0] (ram1p1rwe_0_8_128_1)                       0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U68/Y (NBUFFX2_RVT)                                 0.38      12.44 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U59/Y (OR2X2_RVT)                                   0.24      12.69 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U5/Y (NOR2X2_RVT)                                   0.27      12.96 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U72/Y (NBUFFX2_RVT)                                 0.26      13.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U73/Y (NBUFFX2_RVT)                                 0.25      13.48 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U80/Y (MUX21X1_RVT)                                 0.66      14.14 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][122]/D (DFFX1_RVT)                   0.14      14.28 r
+  data arrival time                                                                                                                 14.28
+
+  clock clk (rise edge)                                                                                                   1.00       1.00
+  clock network delay (ideal)                                                                                             0.00       1.00
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][122]/CLK (DFFX1_RVT)                 0.00       1.00 r
+  library setup time                                                                                                     -0.03       0.97
+  data required time                                                                                                                 0.97
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                 0.97
+  data arrival time                                                                                                                -14.28
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                                                                 -13.31
+
+
+  Startpoint: dut/ifu/Spill.spill/CurrState_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][121]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                                                                   Incr       Path
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                                                                   0.00       0.00
+  clock network delay (ideal)                                                                                             0.00       0.00
+  dut/ifu/Spill.spill/CurrState_reg[0]/CLK (DFFX2_RVT)                                                                    0.00 #     0.00 r
+  dut/ifu/Spill.spill/CurrState_reg[0]/Q (DFFX2_RVT)                                                                      0.10       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/s (mux2_WIDTH64_23)                                                                      0.00       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/U3/Y (NBUFFX2_RVT)                                                                       0.41       0.51 r
+  dut/ifu/Spill.spill/pcspillmux/U58/Y (NBUFFX2_RVT)                                                                      0.20       0.71 r
+  dut/ifu/Spill.spill/pcspillmux/U2/Y (NBUFFX2_RVT)                                                                       0.27       0.98 r
+  dut/ifu/Spill.spill/pcspillmux/U71/Y (MUX21X1_RVT)                                                                      0.38       1.35 f
+  dut/ifu/Spill.spill/pcspillmux/y[55] (mux2_WIDTH64_23)                                                                  0.00       1.35 f
+  dut/ifu/Spill.spill/PCSpillF[55] (spill__047949)                                                                        0.00       1.35 f
+  dut/ifu/immu.immu/VAdr[55] (mmu_32_1_047949)                                                                            0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/d0[43] (mux2_WIDTH44_1)                                                                    0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/U14/Y (INVX1_RVT)                                                                          0.21       1.56 r
+  dut/ifu/immu.immu/addressmux/U13/Y (INVX1_RVT)                                                                          0.23       1.80 f
+  dut/ifu/immu.immu/addressmux/y[43] (mux2_WIDTH44_1)                                                                     0.00       1.80 f
+  dut/ifu/immu.immu/PhysicalAddress[55] (mmu_32_1_047949)                                                                 0.00       1.80 f
+  dut/ifu/bus.icache.icache/PAdr[55] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                              0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/PAdr[55] (cacheway_56_8_512_47_6_3_1_047949)                                     0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U122/Y (XOR2X1_RVT)                                                              1.00       2.79 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U86/Y (OR4X1_RVT)                                                                0.22       3.01 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U70/Y (NOR2X0_RVT)                                                               0.22       3.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U68/Y (AND4X1_RVT)                                                               0.18       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/d0[0] (mux2_WIDTH1_1)                                  0.00       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/U1/Y (OR2X2_RVT)                                       0.20       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/y[0] (mux2_WIDTH1_1)                                   0.00       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U159/Y (INVX0_RVT)                                                               0.24       3.85 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U19/Y (NBUFFX2_RVT)                                                              0.19       4.05 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U28/Y (NBUFFX2_RVT)                                                              0.20       4.24 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U157/Y (INVX1_RVT)                                                               0.28       4.52 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U774/Y (AND2X1_RVT)                                                              0.23       4.75 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/ReadDataLineWay[321] (cacheway_56_8_512_47_6_3_1_047949)                         0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/a[0][321] (or_rows_ROWS1_COLS512_1)                                             0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U11/Y (INVX1_RVT)                                                               0.20       4.96 r
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U18/Y (INVX1_RVT)                                                               0.21       5.16 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/y[321] (or_rows_ROWS1_COLS512_1)                                                0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/d0[321] (mux2_WIDTH512_1)                                                      0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/U213/Y (MUX21X1_RVT)                                                           0.17       5.34 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/y[321] (mux2_WIDTH512_1)                                                       0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataLine[321] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)      0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U140/Y (AND2X1_RVT)                                                          0.17       5.51 f
+  dut/ifu/bus.icache.icache/subcachelineread/U143/Y (NOR4X1_RVT)                                                          0.21       5.72 r
+  dut/ifu/bus.icache.icache/subcachelineread/U144/Y (NOR2X0_RVT)                                                          0.25       5.97 f
+  dut/ifu/bus.icache.icache/subcachelineread/U149/Y (OR3X1_RVT)                                                           0.18       6.14 f
+  dut/ifu/bus.icache.icache/subcachelineread/U150/Y (OR3X1_RVT)                                                           0.19       6.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U7/Y (OR4X2_RVT)                                                             0.21       6.55 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataWord[1] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)        0.00       6.55 f
+  dut/ifu/bus.icache.icache/ReadDataWord[1] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                       0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/d0[1] (mux3_WIDTH32)                                                                 0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/U4/Y (MUX21X1_RVT)                                                                   0.17       6.73 f
+  dut/ifu/bus.icache.UnCachedDataMux/y[1] (mux3_WIDTH32)                                                                  0.00       6.73 f
+  dut/ifu/Spill.spill/InstrRawF[1] (spill__047949)                                                                        0.00       6.73 f
+  dut/ifu/Spill.spill/U7/Y (INVX0_RVT)                                                                                    0.19       6.92 r
+  dut/ifu/Spill.spill/U8/Y (OR3X1_RVT)                                                                                    0.19       7.11 r
+  dut/ifu/Spill.spill/U40/Y (OAI21X1_RVT)                                                                                 0.20       7.31 f
+  dut/ifu/Spill.spill/SelSpillNextF (spill__047949)                                                                       0.00       7.31 f
+  dut/ifu/U1008/Y (OR2X1_RVT)                                                                                             0.24       7.55 f
+  dut/ifu/IFUStallF (ifu__047949)                                                                                         0.00       7.55 f
+  dut/hzu/IFUStallF (hazard)                                                                                              0.00       7.55 f
+  dut/hzu/U4/Y (INVX0_RVT)                                                                                                0.16       7.71 r
+  dut/hzu/U5/Y (OR3X1_RVT)                                                                                                0.20       7.91 r
+  dut/hzu/U8/Y (NAND2X0_RVT)                                                                                              0.17       8.07 f
+  dut/hzu/StallM (hazard)                                                                                                 0.00       8.07 f
+  dut/mdu.mdu/StallM (mdu__047949)                                                                                        0.00       8.07 f
+  dut/mdu.mdu/div.div/StallM (div__047949)                                                                                0.00       8.07 f
+  dut/mdu.mdu/div.div/U11/Y (OAI21X2_RVT)                                                                                 0.23       8.30 r
+  dut/mdu.mdu/div.div/DivBusyE (div__047949)                                                                              0.00       8.30 r
+  dut/mdu.mdu/DivBusyE (mdu__047949)                                                                                      0.00       8.30 r
+  dut/hzu/DivBusyE (hazard)                                                                                               0.00       8.30 r
+  dut/hzu/U24/Y (OAI21X2_RVT)                                                                                             0.29       8.59 f
+  dut/hzu/FlushE (hazard)                                                                                                 0.00       8.59 f
+  dut/ifu/FlushE (ifu__047949)                                                                                            0.00       8.59 f
+  dut/ifu/bpred.bpred/FlushE (bpred__047949)                                                                              0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/FlushE (gshare_64_5_047949)                                        0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U71/Y (NOR4X1_RVT)                                                 0.31       8.89 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U72/Y (AND2X1_RVT)                                                 0.23       9.13 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U115/Y (OR2X2_RVT)                                                 0.22       9.34 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/BPDirF[1] (gshare_64_5_047949)                                     0.00       9.34 r
+  dut/ifu/bpred.bpred/U5/Y (OR2X1_RVT)                                                                                    0.21       9.56 r
+  dut/ifu/bpred.bpred/U73/Y (AND2X1_RVT)                                                                                  0.17       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/s (mux2_WIDTH64_20)                                                                0.00       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U4/Y (INVX0_RVT)                                                                   0.24       9.97 f
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U23/Y (OAI22X1_RVT)                                                                0.25      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/y[6] (mux2_WIDTH64_20)                                                             0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/d0[6] (mux2_WIDTH64_19)                                                            0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U2/Y (OR2X1_RVT)                                                                   0.18      10.40 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U5/Y (AND2X1_RVT)                                                                  0.17      10.56 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/y[6] (mux2_WIDTH64_19)                                                             0.00      10.56 r
+  dut/ifu/bpred.bpred/PC1NextF[6] (bpred__047949)                                                                         0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/d0[6] (mux2_WIDTH64_28)                                                                          0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/U7/Y (OR2X2_RVT)                                                                                 0.20      10.77 r
+  dut/ifu/genblk5.pcmux2/U5/Y (AND2X1_RVT)                                                                                0.18      10.94 r
+  dut/ifu/genblk5.pcmux2/y[6] (mux2_WIDTH64_28)                                                                           0.00      10.94 r
+  dut/ifu/pcmux3/d0[6] (mux3_WIDTH64_8)                                                                                   0.00      10.94 r
+  dut/ifu/pcmux3/U4/Y (OR2X1_RVT)                                                                                         0.18      11.13 r
+  dut/ifu/pcmux3/U3/Y (AND2X1_RVT)                                                                                        0.16      11.29 r
+  dut/ifu/pcmux3/y[6] (mux3_WIDTH64_8)                                                                                    0.00      11.29 r
+  dut/ifu/pcresetmux/d0[6] (mux2_WIDTH64_27)                                                                              0.00      11.29 r
+  dut/ifu/pcresetmux/U8/Y (AND2X1_RVT)                                                                                    0.17      11.46 r
+  dut/ifu/pcresetmux/y[6] (mux2_WIDTH64_27)                                                                               0.00      11.46 r
+  dut/ifu/Spill.spill/PCNextF[6] (spill__047949)                                                                          0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/d0[6] (mux2_WIDTH64_24)                                                              0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/U7/Y (OR2X1_RVT)                                                                     0.21      11.67 r
+  dut/ifu/Spill.spill/pcnextspillmux/U8/Y (AND2X1_RVT)                                                                    0.17      11.84 r
+  dut/ifu/Spill.spill/pcnextspillmux/y[6] (mux2_WIDTH64_24)                                                               0.00      11.84 r
+  dut/ifu/Spill.spill/PCSpillNextF[6] (spill__047949)                                                                     0.00      11.84 r
+  dut/ifu/bus.icache.icache/NextSet[6] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                            0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/d0[0] (mux3_WIDTH3_5)                                                           0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/U1/Y (AO22X1_RVT)                                                               0.22      12.06 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/y[0] (mux3_WIDTH3_5)                                                            0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/CacheSetData[0] (cacheway_56_8_512_47_6_3_1_047949)                              0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/addr[0] (ram1p1rwe_0_8_128_1)                       0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U68/Y (NBUFFX2_RVT)                                 0.38      12.44 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U59/Y (OR2X2_RVT)                                   0.24      12.69 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U5/Y (NOR2X2_RVT)                                   0.27      12.96 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U72/Y (NBUFFX2_RVT)                                 0.26      13.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U73/Y (NBUFFX2_RVT)                                 0.25      13.48 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U81/Y (MUX21X1_RVT)                                 0.66      14.14 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][121]/D (DFFX1_RVT)                   0.14      14.28 r
+  data arrival time                                                                                                                 14.28
+
+  clock clk (rise edge)                                                                                                   1.00       1.00
+  clock network delay (ideal)                                                                                             0.00       1.00
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][121]/CLK (DFFX1_RVT)                 0.00       1.00 r
+  library setup time                                                                                                     -0.03       0.97
+  data required time                                                                                                                 0.97
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                 0.97
+  data arrival time                                                                                                                -14.28
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                                                                 -13.31
+
+
+  Startpoint: dut/ifu/Spill.spill/CurrState_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][120]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                                                                   Incr       Path
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                                                                   0.00       0.00
+  clock network delay (ideal)                                                                                             0.00       0.00
+  dut/ifu/Spill.spill/CurrState_reg[0]/CLK (DFFX2_RVT)                                                                    0.00 #     0.00 r
+  dut/ifu/Spill.spill/CurrState_reg[0]/Q (DFFX2_RVT)                                                                      0.10       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/s (mux2_WIDTH64_23)                                                                      0.00       0.10 r
+  dut/ifu/Spill.spill/pcspillmux/U3/Y (NBUFFX2_RVT)                                                                       0.41       0.51 r
+  dut/ifu/Spill.spill/pcspillmux/U58/Y (NBUFFX2_RVT)                                                                      0.20       0.71 r
+  dut/ifu/Spill.spill/pcspillmux/U2/Y (NBUFFX2_RVT)                                                                       0.27       0.98 r
+  dut/ifu/Spill.spill/pcspillmux/U71/Y (MUX21X1_RVT)                                                                      0.38       1.35 f
+  dut/ifu/Spill.spill/pcspillmux/y[55] (mux2_WIDTH64_23)                                                                  0.00       1.35 f
+  dut/ifu/Spill.spill/PCSpillF[55] (spill__047949)                                                                        0.00       1.35 f
+  dut/ifu/immu.immu/VAdr[55] (mmu_32_1_047949)                                                                            0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/d0[43] (mux2_WIDTH44_1)                                                                    0.00       1.35 f
+  dut/ifu/immu.immu/addressmux/U14/Y (INVX1_RVT)                                                                          0.21       1.56 r
+  dut/ifu/immu.immu/addressmux/U13/Y (INVX1_RVT)                                                                          0.23       1.80 f
+  dut/ifu/immu.immu/addressmux/y[43] (mux2_WIDTH44_1)                                                                     0.00       1.80 f
+  dut/ifu/immu.immu/PhysicalAddress[55] (mmu_32_1_047949)                                                                 0.00       1.80 f
+  dut/ifu/bus.icache.icache/PAdr[55] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                              0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/PAdr[55] (cacheway_56_8_512_47_6_3_1_047949)                                     0.00       1.80 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U122/Y (XOR2X1_RVT)                                                              1.00       2.79 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U86/Y (OR4X1_RVT)                                                                0.22       3.01 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U70/Y (NOR2X0_RVT)                                                               0.22       3.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U68/Y (AND4X1_RVT)                                                               0.18       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/d0[0] (mux2_WIDTH1_1)                                  0.00       3.41 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/U1/Y (OR2X2_RVT)                                       0.20       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/flushlogic.selectedwaymux/y[0] (mux2_WIDTH1_1)                                   0.00       3.62 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U159/Y (INVX0_RVT)                                                               0.24       3.85 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U19/Y (NBUFFX2_RVT)                                                              0.19       4.05 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U28/Y (NBUFFX2_RVT)                                                              0.20       4.24 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/U157/Y (INVX1_RVT)                                                               0.28       4.52 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/U774/Y (AND2X1_RVT)                                                              0.23       4.75 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/ReadDataLineWay[321] (cacheway_56_8_512_47_6_3_1_047949)                         0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/a[0][321] (or_rows_ROWS1_COLS512_1)                                             0.00       4.75 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U11/Y (INVX1_RVT)                                                               0.20       4.96 r
+  dut/ifu/bus.icache.icache/ReadDataAOMux/U18/Y (INVX1_RVT)                                                               0.21       5.16 f
+  dut/ifu/bus.icache.icache/ReadDataAOMux/y[321] (or_rows_ROWS1_COLS512_1)                                                0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/d0[321] (mux2_WIDTH512_1)                                                      0.00       5.16 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/U213/Y (MUX21X1_RVT)                                                           0.17       5.34 f
+  dut/ifu/bus.icache.icache/EarlyReturnMux/y[321] (mux2_WIDTH512_1)                                                       0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataLine[321] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)      0.00       5.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U140/Y (AND2X1_RVT)                                                          0.17       5.51 f
+  dut/ifu/bus.icache.icache/subcachelineread/U143/Y (NOR4X1_RVT)                                                          0.21       5.72 r
+  dut/ifu/bus.icache.icache/subcachelineread/U144/Y (NOR2X0_RVT)                                                          0.25       5.97 f
+  dut/ifu/bus.icache.icache/subcachelineread/U149/Y (OR3X1_RVT)                                                           0.18       6.14 f
+  dut/ifu/bus.icache.icache/subcachelineread/U150/Y (OR3X1_RVT)                                                           0.19       6.34 f
+  dut/ifu/bus.icache.icache/subcachelineread/U7/Y (OR4X2_RVT)                                                             0.21       6.55 f
+  dut/ifu/bus.icache.icache/subcachelineread/ReadDataWord[1] (subcachelineread_LINELEN512_WORDLEN32_MUXINTERVAL16)        0.00       6.55 f
+  dut/ifu/bus.icache.icache/ReadDataWord[1] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                       0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/d0[1] (mux3_WIDTH32)                                                                 0.00       6.55 f
+  dut/ifu/bus.icache.UnCachedDataMux/U4/Y (MUX21X1_RVT)                                                                   0.17       6.73 f
+  dut/ifu/bus.icache.UnCachedDataMux/y[1] (mux3_WIDTH32)                                                                  0.00       6.73 f
+  dut/ifu/Spill.spill/InstrRawF[1] (spill__047949)                                                                        0.00       6.73 f
+  dut/ifu/Spill.spill/U7/Y (INVX0_RVT)                                                                                    0.19       6.92 r
+  dut/ifu/Spill.spill/U8/Y (OR3X1_RVT)                                                                                    0.19       7.11 r
+  dut/ifu/Spill.spill/U40/Y (OAI21X1_RVT)                                                                                 0.20       7.31 f
+  dut/ifu/Spill.spill/SelSpillNextF (spill__047949)                                                                       0.00       7.31 f
+  dut/ifu/U1008/Y (OR2X1_RVT)                                                                                             0.24       7.55 f
+  dut/ifu/IFUStallF (ifu__047949)                                                                                         0.00       7.55 f
+  dut/hzu/IFUStallF (hazard)                                                                                              0.00       7.55 f
+  dut/hzu/U4/Y (INVX0_RVT)                                                                                                0.16       7.71 r
+  dut/hzu/U5/Y (OR3X1_RVT)                                                                                                0.20       7.91 r
+  dut/hzu/U8/Y (NAND2X0_RVT)                                                                                              0.17       8.07 f
+  dut/hzu/StallM (hazard)                                                                                                 0.00       8.07 f
+  dut/mdu.mdu/StallM (mdu__047949)                                                                                        0.00       8.07 f
+  dut/mdu.mdu/div.div/StallM (div__047949)                                                                                0.00       8.07 f
+  dut/mdu.mdu/div.div/U11/Y (OAI21X2_RVT)                                                                                 0.23       8.30 r
+  dut/mdu.mdu/div.div/DivBusyE (div__047949)                                                                              0.00       8.30 r
+  dut/mdu.mdu/DivBusyE (mdu__047949)                                                                                      0.00       8.30 r
+  dut/hzu/DivBusyE (hazard)                                                                                               0.00       8.30 r
+  dut/hzu/U24/Y (OAI21X2_RVT)                                                                                             0.29       8.59 f
+  dut/hzu/FlushE (hazard)                                                                                                 0.00       8.59 f
+  dut/ifu/FlushE (ifu__047949)                                                                                            0.00       8.59 f
+  dut/ifu/bpred.bpred/FlushE (bpred__047949)                                                                              0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/FlushE (gshare_64_5_047949)                                        0.00       8.59 f
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U71/Y (NOR4X1_RVT)                                                 0.31       8.89 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U72/Y (AND2X1_RVT)                                                 0.23       9.13 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/U115/Y (OR2X2_RVT)                                                 0.22       9.34 r
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor/BPDirF[1] (gshare_64_5_047949)                                     0.00       9.34 r
+  dut/ifu/bpred.bpred/U5/Y (OR2X1_RVT)                                                                                    0.21       9.56 r
+  dut/ifu/bpred.bpred/U73/Y (AND2X1_RVT)                                                                                  0.17       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/s (mux2_WIDTH64_20)                                                                0.00       9.73 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U4/Y (INVX0_RVT)                                                                   0.24       9.97 f
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/U23/Y (OAI22X1_RVT)                                                                0.25      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux0/y[6] (mux2_WIDTH64_20)                                                             0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/d0[6] (mux2_WIDTH64_19)                                                            0.00      10.22 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U2/Y (OR2X1_RVT)                                                                   0.18      10.40 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/U5/Y (AND2X1_RVT)                                                                  0.17      10.56 r
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1/y[6] (mux2_WIDTH64_19)                                                             0.00      10.56 r
+  dut/ifu/bpred.bpred/PC1NextF[6] (bpred__047949)                                                                         0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/d0[6] (mux2_WIDTH64_28)                                                                          0.00      10.56 r
+  dut/ifu/genblk5.pcmux2/U7/Y (OR2X2_RVT)                                                                                 0.20      10.77 r
+  dut/ifu/genblk5.pcmux2/U5/Y (AND2X1_RVT)                                                                                0.18      10.94 r
+  dut/ifu/genblk5.pcmux2/y[6] (mux2_WIDTH64_28)                                                                           0.00      10.94 r
+  dut/ifu/pcmux3/d0[6] (mux3_WIDTH64_8)                                                                                   0.00      10.94 r
+  dut/ifu/pcmux3/U4/Y (OR2X1_RVT)                                                                                         0.18      11.13 r
+  dut/ifu/pcmux3/U3/Y (AND2X1_RVT)                                                                                        0.16      11.29 r
+  dut/ifu/pcmux3/y[6] (mux3_WIDTH64_8)                                                                                    0.00      11.29 r
+  dut/ifu/pcresetmux/d0[6] (mux2_WIDTH64_27)                                                                              0.00      11.29 r
+  dut/ifu/pcresetmux/U8/Y (AND2X1_RVT)                                                                                    0.17      11.46 r
+  dut/ifu/pcresetmux/y[6] (mux2_WIDTH64_27)                                                                               0.00      11.46 r
+  dut/ifu/Spill.spill/PCNextF[6] (spill__047949)                                                                          0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/d0[6] (mux2_WIDTH64_24)                                                              0.00      11.46 r
+  dut/ifu/Spill.spill/pcnextspillmux/U7/Y (OR2X1_RVT)                                                                     0.21      11.67 r
+  dut/ifu/Spill.spill/pcnextspillmux/U8/Y (AND2X1_RVT)                                                                    0.17      11.84 r
+  dut/ifu/Spill.spill/pcnextspillmux/y[6] (mux2_WIDTH64_24)                                                               0.00      11.84 r
+  dut/ifu/Spill.spill/PCSpillNextF[6] (spill__047949)                                                                     0.00      11.84 r
+  dut/ifu/bus.icache.icache/NextSet[6] (cache_56_512_8_6_3_1_3_32_16_1_047949)                                            0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/d0[0] (mux3_WIDTH3_5)                                                           0.00      11.84 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/U1/Y (AO22X1_RVT)                                                               0.22      12.06 r
+  dut/ifu/bus.icache.icache/AdrSelMuxData/y[0] (mux3_WIDTH3_5)                                                            0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/CacheSetData[0] (cacheway_56_8_512_47_6_3_1_047949)                              0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/addr[0] (ram1p1rwe_0_8_128_1)                       0.00      12.06 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U68/Y (NBUFFX2_RVT)                                 0.38      12.44 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U59/Y (OR2X2_RVT)                                   0.24      12.69 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U5/Y (NOR2X2_RVT)                                   0.27      12.96 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U72/Y (NBUFFX2_RVT)                                 0.26      13.23 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U73/Y (NBUFFX2_RVT)                                 0.25      13.48 f
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/U74/Y (MUX21X1_RVT)                                 0.66      14.14 r
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][120]/D (DFFX1_RVT)                   0.14      14.28 r
+  data arrival time                                                                                                                 14.28
+
+  clock clk (rise edge)                                                                                                   1.00       1.00
+  clock network delay (ideal)                                                                                             0.00       1.00
+  dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][120]/CLK (DFFX1_RVT)                 0.00       1.00 r
+  library setup time                                                                                                     -0.03       0.97
+  data required time                                                                                                                 0.97
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                 0.97
+  data arrival time                                                                                                                -14.28
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                                                                 -13.31
+
+
+1

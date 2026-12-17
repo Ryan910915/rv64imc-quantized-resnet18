@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:17:34 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32rvt_tt1p05v25c (File: /usr/cadtool/ee6455/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db)
+
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+
+Global Operating Voltage = 1.05 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  71.9538 mW   (99%)
+  Net Switching Power  = 433.2898 uW    (1%)
+                         ---------
+Total Dynamic Power    =  72.3871 mW  (100%)
+
+Cell Leakage Power     =  47.4913 mW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  7.1463e+04            0.2918        5.1353e+05        7.1464e+04  (  59.62%)  i
+register          58.4609           20.2940        2.2468e+10        2.2545e+04  (  18.81%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational    424.6303          412.6976        2.5023e+10        2.5860e+04  (  21.57%)
+--------------------------------------------------------------------------------------------------
+Total          7.1946e+04 uW       433.2834 uW     4.7491e+10 pW     1.1987e+05 uW
+1

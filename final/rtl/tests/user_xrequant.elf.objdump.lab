@@ -1,0 +1,9 @@
+_start
+finish
+trap_entry
+main
+rng_state
+tohost
+__bss_end
+__bss_start
+__stack_top

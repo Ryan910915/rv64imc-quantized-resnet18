@@ -1,0 +1,94 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:18:00 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+  Startpoint: dut/ieu/c/RdMReg/q_reg[4]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+  Point                                                             Incr       Path
+  ------------------------------------------------------------------------------------
+  clock clk (rise edge)                                             0.00       0.00
+  clock network delay (ideal)                                       0.00       0.00
+  dut/ieu/c/RdMReg/q_reg[4]/CLK (DFFX1_RVT)                         0.00 #     0.00 r
+  dut/ieu/c/RdMReg/q_reg[4]/Q (DFFX1_RVT)                           0.09       0.09 f
+  dut/ieu/c/RdMReg/q[4] (flopenrc_WIDTH5_5)                         0.00       0.09 f
+  dut/ieu/c/U60/Y (XNOR2X1_RVT)                                     0.10       0.19 r
+  dut/ieu/c/U6/Y (OR3X1_RVT)                                        0.06       0.25 r
+  dut/ieu/c/U5/Y (OR3X1_RVT)                                        0.05       0.30 r
+  dut/ieu/c/U61/Y (AND4X1_RVT)                                      0.07       0.37 r
+  dut/ieu/c/ForwardAE[0] (controller__706949)                       0.00       0.37 r
+  dut/ieu/dp/ForwardAE[0] (datapath__706949)                        0.00       0.37 r
+  dut/ieu/dp/faemux/s[0] (mux3_WIDTH64_6)                           0.00       0.37 r
+  dut/ieu/dp/faemux/U9/Y (AND2X1_RVT)                               0.06       0.42 r
+  dut/ieu/dp/faemux/U56/Y (NBUFFX2_RVT)                             0.05       0.48 r
+  dut/ieu/dp/faemux/U72/Y (NBUFFX2_RVT)                             0.05       0.53 r
+  dut/ieu/dp/faemux/U73/Y (AO222X1_RVT)                             0.11       0.64 r
+  dut/ieu/dp/faemux/y[60] (mux3_WIDTH64_6)                          0.00       0.64 r
+  dut/ieu/dp/ForwardedSrcAE[60] (datapath__706949)                  0.00       0.64 r
+  dut/ieu/ForwardedSrcAE[60] (ieu__706949)                          0.00       0.64 r
+  dut/mdu.mdu/ForwardedSrcAE[60] (mdu__706949)                      0.00       0.64 r
+  dut/mdu.mdu/U2/Y (NBUFFX2_RVT)                                    0.06       0.70 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/SrcAE[60] (xqmac8) <-                 0.00       0.70 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/U8/Y (INVX0_RVT)                      0.04       0.73 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/U6/Y (INVX1_RVT)                      0.05       0.78 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/U707/Y (AND2X1_RVT)                   0.06       0.84 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/U708/Y (AND3X1_RVT)                   0.06       0.90 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/U709/Y (AOI21X1_RVT)                  0.06       0.96 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_4/U10/S (FADDX1_RVT)           0.13       1.09 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_1/U9/S (FADDX1_RVT)            0.14       1.22 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_5/U7/S (FADDX1_RVT)            0.13       1.36 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_21/U4/S (FADDX1_RVT)           0.14       1.49 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_23/U2/CO (FADDX1_RVT)          0.09       1.59 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_13/U2/S (FADDX1_RVT)           0.13       1.71 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U13/CO (FADDX1_RVT)          0.10       1.82 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U12/CO (FADDX1_RVT)          0.09       1.90 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U11/CO (FADDX1_RVT)          0.09       1.99 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U10/CO (FADDX1_RVT)          0.09       2.08 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U9/CO (FADDX1_RVT)           0.09       2.17 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U8/CO (FADDX1_RVT)           0.09       2.26 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U7/CO (FADDX1_RVT)           0.09       2.34 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U6/CO (FADDX1_RVT)           0.09       2.43 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U5/CO (FADDX1_RVT)           0.09       2.52 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U4/CO (FADDX1_RVT)           0.09       2.61 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U3/CO (FADDX1_RVT)           0.09       2.69 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/intadd_0/U2/S (FADDX1_RVT)            0.11       2.81 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/d[17] (flopenrc_WIDTH19)      0.00       2.81 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/U49/Y (INVX0_RVT)             0.03       2.83 r
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/U50/Y (NOR2X0_RVT)            0.06       2.89 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/U51/Y (OR2X1_RVT)             0.04       2.93 f
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D (DFFX1_RVT)       0.01       2.94 f
+  data arrival time                                                            2.94
+
+  clock clk (rise edge)                                             2.00       2.00
+  clock network delay (ideal)                                       0.00       2.00
+  dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/CLK (DFFX1_RVT)     0.00       2.00 r
+  library setup time                                               -0.02       1.98
+  data required time                                                           1.98
+  ------------------------------------------------------------------------------------
+  data required time                                                           1.98
+  data arrival time                                                           -2.94
+  ------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                            -0.96
+
+
+1

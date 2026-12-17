@@ -1,0 +1,95 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:01:14 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+  Startpoint: dut/ieu/c/Rs2EReg/q_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[49]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                                 Incr       Path
+  ----------------------------------------------------------------------------------------
+  clock clk (rise edge)                                                 0.00       0.00
+  clock network delay (ideal)                                           0.00       0.00
+  dut/ieu/c/Rs2EReg/q_reg[0]/CLK (DFFX1_RVT)                            0.00 #     0.00 r
+  dut/ieu/c/Rs2EReg/q_reg[0]/Q (DFFX1_RVT)                              0.09       0.09 f
+  dut/ieu/c/Rs2EReg/q[0] (flopenrc_WIDTH5_8)                            0.00       0.09 f
+  dut/ieu/c/U35/Y (XNOR2X1_RVT)                                         0.46       0.55 f
+  dut/ieu/c/U33/Y (AND3X1_RVT)                                          0.16       0.70 f
+  dut/ieu/c/U11/Y (NAND4X1_RVT)                                         0.20       0.91 r
+  dut/ieu/c/U10/Y (NOR2X2_RVT)                                          0.20       1.10 f
+  dut/ieu/c/ForwardBE[1] (controller__047949)                           0.00       1.10 f
+  dut/ieu/dp/ForwardBE[1] (datapath__047949)                            0.00       1.10 f
+  dut/ieu/dp/fbemux/s[1] (mux3_WIDTH64_5)                               0.00       1.10 f
+  dut/ieu/dp/fbemux/U6/Y (INVX0_RVT)                                    0.21       1.31 r
+  dut/ieu/dp/fbemux/U7/Y (AND2X1_RVT)                                   0.18       1.49 r
+  dut/ieu/dp/fbemux/U24/Y (NBUFFX2_RVT)                                 0.33       1.82 r
+  dut/ieu/dp/fbemux/U67/Y (AO222X1_RVT)                                 0.51       2.33 r
+  dut/ieu/dp/fbemux/y[39] (mux3_WIDTH64_5)                              0.00       2.33 r
+  dut/ieu/dp/U47/Y (NBUFFX2_RVT)                                        0.33       2.66 r
+  dut/ieu/dp/ForwardedSrcBE[39] (datapath__047949)                      0.00       2.66 r
+  dut/ieu/ForwardedSrcBE[39] (ieu__047949)                              0.00       2.66 r
+  dut/mdu.mdu/ForwardedSrcBE[39] (mdu__047949)                          0.00       2.66 r
+  dut/mdu.mdu/xq.xreq.xrequant/ParamE[39] (xrequant) <-                 0.00       2.66 r
+  dut/mdu.mdu/xq.xreq.xrequant/U872/Y (INVX1_RVT)                       0.61       3.27 f
+  dut/mdu.mdu/xq.xreq.xrequant/U112/Y (INVX1_RVT)                       0.47       3.74 r
+  dut/mdu.mdu/xq.xreq.xrequant/U916/Y (OR3X1_RVT)                       0.35       4.08 r
+  dut/mdu.mdu/xq.xreq.xrequant/U114/Y (OR2X2_RVT)                       0.48       4.57 r
+  dut/mdu.mdu/xq.xreq.xrequant/U113/Y (NOR2X0_RVT)                      1.12       5.69 f
+  dut/mdu.mdu/xq.xreq.xrequant/U115/Y (OR2X2_RVT)                       0.24       5.92 f
+  dut/mdu.mdu/xq.xreq.xrequant/U427/Y (XNOR2X1_RVT)                     1.42       7.34 f
+  dut/mdu.mdu/xq.xreq.xrequant/U1829/Y (OAI22X1_RVT)                    0.23       7.57 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1830/Y (OR2X1_RVT)                      0.24       7.81 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1885/CO (FADDX1_RVT)                    0.42       8.23 r
+  dut/mdu.mdu/xq.xreq.xrequant/U52/CO (FADDX1_RVT)                      0.49       8.72 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1891/CO (FADDX1_RVT)                    0.54       9.25 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1878/CO (FADDX1_RVT)                    0.42       9.67 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1882/CO (FADDX1_RVT)                    0.54      10.21 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1879/CO (FADDX1_RVT)                    0.42      10.63 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1847/S (FADDX1_RVT)                     0.56      11.19 f
+  dut/mdu.mdu/xq.xreq.xrequant/U1880/Y (NOR2X0_RVT)                     0.23      11.42 r
+  dut/mdu.mdu/xq.xreq.xrequant/U1923/Y (NOR2X0_RVT)                     0.25      11.67 f
+  dut/mdu.mdu/xq.xreq.xrequant/U2684/Y (AOI21X1_RVT)                    0.20      11.87 r
+  dut/mdu.mdu/xq.xreq.xrequant/U2691/Y (OAI21X1_RVT)                    0.23      12.11 f
+  dut/mdu.mdu/xq.xreq.xrequant/U271/Y (AOI21X1_RVT)                     0.32      12.43 r
+  dut/mdu.mdu/xq.xreq.xrequant/U71/Y (OAI21X1_RVT)                      0.18      12.61 f
+  dut/mdu.mdu/xq.xreq.xrequant/U267/Y (AOI21X1_RVT)                     0.25      12.86 r
+  dut/mdu.mdu/xq.xreq.xrequant/U2749/Y (OAI21X1_RVT)                    0.22      13.08 f
+  dut/mdu.mdu/xq.xreq.xrequant/U885/Y (XNOR2X1_RVT)                     0.36      13.44 r
+  dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/d[49] (flopenrc_WIDTH64_2)      0.00      13.44 r
+  dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/U68/Y (AND2X1_RVT)              0.17      13.61 r
+  dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/U69/Y (OR2X1_RVT)               0.20      13.81 r
+  dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[49]/D (DFFX1_RVT)         0.14      13.95 r
+  data arrival time                                                               13.95
+
+  clock clk (rise edge)                                                 2.00       2.00
+  clock network delay (ideal)                                           0.00       2.00
+  dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[49]/CLK (DFFX1_RVT)       0.00       2.00 r
+  library setup time                                                   -0.03       1.97
+  data required time                                                               1.97
+  ----------------------------------------------------------------------------------------
+  data required time                                                               1.97
+  data arrival time                                                              -13.95
+  ----------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                               -11.98
+
+
+1

@@ -1,0 +1,10 @@
+# build outputs of the scripts
+build_*/
+out/
+*.tar.gz
+simv
+simv.daidir/
+csrc/
+ucli.key
+*.vpd
+*.fsdb

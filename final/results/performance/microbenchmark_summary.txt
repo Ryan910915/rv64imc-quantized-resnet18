@@ -1,0 +1,10 @@
+host=ws34  2026-12-10 17:00:13  patch=5b21065c
+[PASS] bench (10s)
+BENCH dot_scalar elems=4096 cycles=41036 instret=32788 load_stall=4096 dmiss=1 dstall=20
+BENCH dot_scalar_unroll4 elems=4096 cycles=20550 instret=19476 load_stall=0 dmiss=0 dstall=0
+BENCH dot_xqmac8 elems=4096 cycles=4147 instret=3604 load_stall=512 dmiss=0 dstall=0
+BENCH dot_xqmac8_unroll8 elems=4096 cycles=2387 instret=1749 load_stall=512 dmiss=0 dstall=0
+BENCH dot_xqldmac_unroll8 elems=4096 cycles=1278 instret=1238 load_stall=0 dmiss=0 dstall=0
+BENCH requant_software elems=1024 cycles=34409 instret=31503 load_stall=1024 dmiss=5 dstall=100
+BENCH requant_xrequant elems=1024 cycles=8261 instret=6173 load_stall=1024 dmiss=0 dstall=0
+FAILURES=0   logs: /home/m114/m114062512/CA/rtl_gcc/build_run_bench_1210_170013

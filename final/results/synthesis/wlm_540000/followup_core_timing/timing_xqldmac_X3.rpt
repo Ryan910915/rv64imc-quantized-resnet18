@@ -1,0 +1,89 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:01:30 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+  Startpoint: dut/lsu/ReadDataMWReg/q_reg[11]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/mdu.mdu/MDUResultWReg/q_reg[55]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  wallypipelinedcorewrapper 540000         saed32rvt_tt1p05v25c
+
+  Point                                                      Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                                      0.00       0.00
+  clock network delay (ideal)                                0.00       0.00
+  dut/lsu/ReadDataMWReg/q_reg[11]/CLK (DFFX1_RVT)            0.00 #     0.00 r
+  dut/lsu/ReadDataMWReg/q_reg[11]/Q (DFFX1_RVT)              0.08       0.08 r
+  dut/lsu/ReadDataMWReg/q[11] (flopen_WIDTH64_21)            0.00       0.08 r
+  dut/lsu/ReadDataW[11] (lsu__825949)                        0.00       0.08 r
+  dut/xqldmac.xqldmac/ReadDataW[11] (xqldmac) <-             0.00       0.08 r
+  dut/xqldmac.xqldmac/U92/Y (INVX1_RVT)                      0.26       0.34 f
+  dut/xqldmac.xqldmac/U317/Y (NOR2X0_RVT)                    0.44       0.78 r
+  dut/xqldmac.xqldmac/U320/CO (FADDX1_RVT)                   0.55       1.33 r
+  dut/xqldmac.xqldmac/U425/CO (FADDX1_RVT)                   0.55       1.88 r
+  dut/xqldmac.xqldmac/U458/CO (FADDX1_RVT)                   0.55       2.43 r
+  dut/xqldmac.xqldmac/U635/CO (FADDX1_RVT)                   0.54       2.97 r
+  dut/xqldmac.xqldmac/U701/CO (FADDX1_RVT)                   0.54       3.51 r
+  dut/xqldmac.xqldmac/U917/CO (FADDX1_RVT)                   0.54       4.04 r
+  dut/xqldmac.xqldmac/U964/CO (FADDX1_RVT)                   0.42       4.46 r
+  dut/xqldmac.xqldmac/U1085/CO (FADDX1_RVT)                  0.54       5.00 r
+  dut/xqldmac.xqldmac/U1103/CO (FADDX1_RVT)                  0.42       5.42 r
+  dut/xqldmac.xqldmac/U1201/S (FADDX1_RVT)                   0.53       5.95 r
+  dut/xqldmac.xqldmac/U1132/Y (NOR2X0_RVT)                   0.26       6.20 f
+  dut/xqldmac.xqldmac/U1136/Y (NOR2X0_RVT)                   0.25       6.45 r
+  dut/xqldmac.xqldmac/U1144/Y (AOI21X1_RVT)                  0.20       6.65 f
+  dut/xqldmac.xqldmac/U1145/Y (OAI21X1_RVT)                  0.17       6.82 r
+  dut/xqldmac.xqldmac/U1240/Y (AO21X1_RVT)                   0.21       7.03 r
+  dut/xqldmac.xqldmac/U1389/CO (FADDX1_RVT)                  0.42       7.44 r
+  dut/xqldmac.xqldmac/U1383/CO (FADDX1_RVT)                  0.42       7.86 r
+  dut/xqldmac.xqldmac/U1377/CO (FADDX1_RVT)                  0.42       8.28 r
+  dut/xqldmac.xqldmac/U1362/CO (FADDX1_RVT)                  0.42       8.70 r
+  dut/xqldmac.xqldmac/U1356/CO (FADDX1_RVT)                  0.42       9.11 r
+  dut/xqldmac.xqldmac/U1350/CO (FADDX1_RVT)                  0.42       9.53 r
+  dut/xqldmac.xqldmac/U1344/CO (FADDX1_RVT)                  0.42       9.95 r
+  dut/xqldmac.xqldmac/U1335/CO (FADDX1_RVT)                  0.42      10.37 r
+  dut/xqldmac.xqldmac/U1328/CO (FADDX1_RVT)                  0.41      10.78 r
+  dut/xqldmac.xqldmac/U1243/Y (XOR2X1_RVT)                   0.28      11.06 r
+  dut/xqldmac.xqldmac/U1246/Y (MUX21X1_RVT)                  0.18      11.24 r
+  dut/xqldmac.xqldmac/ResultM[31] (xqldmac) <-               0.00      11.24 r
+  dut/mdu.mdu/XqaccResultM[31] (mdu__825949)                 0.00      11.24 r
+  dut/mdu.mdu/U367/Y (AND2X1_RVT)                            0.21      11.45 r
+  dut/mdu.mdu/U388/Y (OR3X1_RVT)                             0.24      11.69 r
+  dut/mdu.mdu/U541/Y (NBUFFX2_RVT)                           0.23      11.92 r
+  dut/mdu.mdu/U669/Y (OR3X1_RVT)                             0.58      12.50 r
+  dut/mdu.mdu/MDUResultWReg/d[55] (flopenrc_WIDTH64_15)      0.00      12.50 r
+  dut/mdu.mdu/MDUResultWReg/U120/Y (INVX0_RVT)               0.16      12.66 f
+  dut/mdu.mdu/MDUResultWReg/U121/Y (OAI22X1_RVT)             0.19      12.85 r
+  dut/mdu.mdu/MDUResultWReg/q_reg[55]/D (DFFX1_RVT)          0.14      12.99 r
+  data arrival time                                                    12.99
+
+  clock clk (rise edge)                                      2.00       2.00
+  clock network delay (ideal)                                0.00       2.00
+  dut/mdu.mdu/MDUResultWReg/q_reg[55]/CLK (DFFX1_RVT)        0.00       2.00 r
+  library setup time                                        -0.03       1.97
+  data required time                                                    1.97
+  -----------------------------------------------------------------------------
+  data required time                                                    1.97
+  data arrival time                                                   -12.99
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                    -11.02
+
+
+1

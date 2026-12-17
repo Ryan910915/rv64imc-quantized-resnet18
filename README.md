@@ -574,3 +574,14 @@ The major result is the XQMAC8 packed INT8 MAC instruction, which reduces full-m
 XREQUANT successfully fuses fixed-point requantization, rounding, shifting, zero-point addition, and saturation into one custom instruction and substantially reduces instructions per output for residual ADD operations. Its local arithmetic savings are partially offset by additional load overhead in the first RGB convolution.
 
 All B0, X1, and X2 configurations preserve full-model correctness.
+---
+
+# Final Stage: CV-Wally RTL, Verification and PPA
+
+The final stage implements XQMAC8, XREQUANT and a fused load + MAC extension in the CV-Wally RTL, verifies them,
+and measures cycles, area and Fmax. Everything is in [final/](final/README.md); the design, experiments and AI
+usage are described in [docs/](docs/).
+
+- On a real ResNet-18 block, X3 is 11.9x faster than the software-optimized baseline B1 in RTL cycles.
+- On the full ResNet-18 on RTL, X3 is 1.30x faster than X2, with all 37 operators matching the TFLite reference.
+- X3 adds 6.6% core area at about 310 MHz (Design Compiler, SAED32): speedup/area 11.2 over B1.

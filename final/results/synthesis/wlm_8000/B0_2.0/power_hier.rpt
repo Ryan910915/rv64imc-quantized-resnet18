@@ -1,0 +1,100 @@
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Fri Dec 11 14:17:31 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32rvt_tt1p05v25c (File: /usr/cadtool/ee6455/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v25c.db)
+
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+wallypipelinedcorewrapper 8000           saed32rvt_tt1p05v25c
+
+
+Global Operating Voltage = 1.05 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+wallypipelinedcorewrapper               412.991 7.12e+04 4.57e+10 1.17e+05 100.0
+  dut (wallypipelinedcore__170949)      392.617 7.12e+04 4.57e+10 1.17e+05 100.0
+    mdu.mdu (mdu__170949)                14.542 1.73e+03 4.24e+09 5.98e+03   5.1
+      MDUResultWReg (flopenrc_WIDTH64_12)    1.932  209.832 1.02e+08  313.732   0.3
+      W64MReg (flopenrc_WIDTH1_14)     1.02e-02    3.307 1.81e+06    5.125   0.0
+      div.div (div__170949)               1.102  660.378 1.37e+09 2.03e+03   1.7
+      mul (mul_XLEN64)                   11.096  852.921 2.69e+09 3.56e+03   3.0
+    priv.priv (privileged__170949)       90.696 1.38e+04 7.87e+09 2.17e+04  18.5
+      trap (trap__170949)                 0.314    0.529 6.71e+06    7.552   0.0
+      ppr (privpiperegs)                  0.115   16.661 8.54e+06   25.313   0.0
+      csr (csr__170949)                  89.692 1.38e+04 7.84e+09 2.17e+04  18.5
+      pmd (privdec__170949)            8.14e-02    3.541 6.57e+06   10.190   0.0
+    hzu (hazard)                          0.472    0.391 5.89e+06    6.750   0.0
+    ebu.ebu (ebu__170949)                 3.497  205.382 1.99e+08  408.179   0.3
+      ebufsmarb (ebufsmarb)            7.18e-02    6.837 5.09e+06   11.998   0.0
+      LSUInput (controllerinput_PA_BITS56_SAVE_ENABLED0)    0.178    0.303 3.18e+07   32.316   0.0
+      IFUInput (controllerinput_PA_BITS56)    1.471  194.000 9.93e+07  294.788   0.3
+    lsu (lsu__170949)                    19.514 1.71e+04 1.15e+10 2.86e+04  24.4
+      ReadDataMWReg (flopen_WIDTH64_21)    0.606  208.824 9.93e+07  308.746   0.3
+      readdataselmux (mux2_WIDTH64_26)    0.000    0.000 3.29e+07   32.866   0.0
+      swbytemask (swbytemask_64_0)        0.253    0.183 3.25e+06    3.688   0.0
+      subwordwrite (subwordwrite_LLEN64)    0.239    0.119 1.73e+07   17.611   0.0
+      subwordread (subwordread__170949)    0.253    0.187 2.46e+07   25.054   0.0
+      bus.dcache.UnCachedDataMux (mux3_WIDTH64_6)    0.000    0.000 7.61e+06    7.611   0.0
+      bus.dcache.ahbcacheinterface (ahbcacheinterface_8_3_512_1_0_170949)    3.854 1.94e+03 7.93e+08 2.73e+03   2.3
+      bus.dcache.dcache (cache_56_512_8_6_3_1_3_64_64_0_170949)   11.657 1.47e+04 1.03e+10 2.50e+04  21.3
+      dmmu.dmmu (mmu_32_0_170949)         0.295    0.618 7.75e+07   78.463   0.1
+      AddressMReg (flopenrc_WIDTH64_13)    1.979  210.379 8.94e+07  301.802   0.3
+    ieu (ieu__170949)                    93.955 8.29e+03 4.13e+09 1.25e+04  10.7
+      dp (datapath__170949)              89.631 8.05e+03 3.98e+09 1.21e+04  10.3
+      c (controller__170949)              4.021  235.265 1.50e+08  388.831   0.3
+    ifu (ifu__170949)                   170.553 3.02e+04 1.77e+10 4.81e+04  41.0
+      genblk12.InstrOrigMux (mux2_WIDTH32_2)    0.116    0.226 6.91e+06    7.247   0.0
+      genblk12.CompressedMReg (flopenrc_WIDTH1_15) 5.13e-02    3.382 1.82e+06    5.248   0.0
+      genblk12.InstrRawMReg (flopenrc_WIDTH16_0)    0.551   53.023 2.20e+07   75.584   0.1
+      genblk12.InstrRawEReg (flopenrc_WIDTH16_1)    0.792   53.569 2.50e+07   79.404   0.1
+      genblk11.CompressedEReg (flopenrc_WIDTH1_16) 3.61e-02    3.410 2.21e+06    5.657   0.0
+      genblk11.CompressedDReg (flopenrc_WIDTH1_17) 3.27e-02    3.420 2.00e+06    5.457   0.0
+      genblk10.PCMReg (flopenr_WIDTH64_8)    1.706  206.751 8.93e+07  297.724   0.3
+      genblk9.InstrMReg (flopenr_WIDTH32_1)    1.112  105.820 4.57e+07  152.657   0.1
+      genblk9.FlushInstrMMux (mux2_WIDTH32_3)    0.210    0.446 6.67e+06    7.325   0.0
+      PCEReg (flopenr_WIDTH64_9)          1.967  206.922 1.01e+08  309.703   0.3
+      InstrEReg (flopenr_WIDTH32_2)       1.315  106.552 5.21e+07  159.966   0.1
+      FlushInstrEMux (mux2_WIDTH32_4)     0.250    0.661 6.93e+06    7.836   0.0
+      decomp.decomp (decompress__170949)    2.461    4.038 6.96e+07   76.100   0.1
+      PCDReg (flopenrc_WIDTH64_14)        1.798  206.829 8.83e+07  296.898   0.3
+      bpred.bpred (bpred__170949)        73.494 1.21e+04 7.55e+09 1.97e+04  16.8
+      pcreg (flopen_WIDTH64_22)           3.139  207.503 1.05e+08  315.464   0.3
+      pcresetmux (mux2_WIDTH64_27)        1.188    0.506 1.17e+07   13.407   0.0
+      pcmux3 (mux3_WIDTH64_7)             0.511    0.415 4.88e+07   49.734   0.0
+      genblk5.pcmux2 (mux2_WIDTH64_28)    0.163    0.488 3.60e+07   36.605   0.0
+      AlignedInstrRawDFlop (flopenl_WIDTH32)    1.740  106.894 4.04e+07  149.032   0.1
+      bus.genblk2.UncachedShiftInstrMux (mux4_WIDTH32)    0.931    2.402 2.12e+07   24.499   0.0
+      bus.icache.UnCachedDataMux (mux3_WIDTH32)    1.041    2.528 1.80e+07   21.549   0.0
+      bus.icache.ahbcacheinterface (ahbcacheinterface_8_3_512_1_1_170949)   35.616 1.77e+03 1.07e+09 2.87e+03   2.5
+      bus.icache.icache (cache_56_512_8_6_3_1_3_32_16_1_170949)   35.208 1.48e+04 7.96e+09 2.28e+04  19.4
+      immu.immu (mmu_32_1_170949)         0.277    0.365 4.16e+07   42.251   0.0
+      Spill.pcspillmmux (mux2_WIDTH64_29) 2.18e-02 7.17e-02 1.46e+07   14.647   0.0
+      Spill.SpillMReg (flopenr_WIDTH1_0) 2.37e-02    3.387 1.93e+06    5.342   0.0
+      Spill.SpillEReg (flopenr_WIDTH1_1) 7.68e-03    3.303 1.89e+06    5.196   0.0
+      Spill.SpillDReg (flopenr_WIDTH1_2) 2.14e-02    3.382 1.60e+06    5.008   0.0
+      Spill.spill (spill__170949)         2.774  265.829 1.64e+08  432.486   0.4
+1

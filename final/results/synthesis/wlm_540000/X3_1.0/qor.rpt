@@ -1,0 +1,86 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'wallypipelinedcorewrapper' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : qor
+Design : wallypipelinedcorewrapper
+Version: X-2025.06
+Date   : Thu Dec 10 20:34:55 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              56.00
+  Critical Path Length:         14.24
+  Critical Path Slack:         -13.27
+  Critical Path Clk Period:      1.00
+  Total Negative Slack:    -233631.17
+  No. of Violating Paths:    22083.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:        369
+  Hierarchical Port Count:      55787
+  Leaf Cell Count:             144436
+  Buf/Inv Cell Count:           26763
+  Buf Cell Count:                9528
+  Inv Cell Count:               17235
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:    122416
+  Sequential Cell Count:        22020
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:   310514.666598
+  Noncombinational Area:
+                        146039.787974
+  Buf/Inv Area:          41437.926110
+  Total Buffer Area:         19379.75
+  Total Inverter Area:       22058.17
+  Macro/Black Box Area:      0.000000
+  Net Area:             209047.395672
+  -----------------------------------
+  Cell Area:            456554.454572
+  Design Area:          665601.850244
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:        170302
+  Nets With Violations:            73
+  Max Trans Violations:             1
+  Max Cap Violations:              72
+  -----------------------------------
+
+
+  Hostname: ws34
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                   27.49
+  Logic Optimization:                183.60
+  Mapping Optimization:              535.77
+  -----------------------------------------
+  Overall Compile Time:             1168.08
+  Overall Compile Wall Clock Time:  1176.06
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 13.27  TNS: 233631.17  Number of Violating Paths: 22083
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

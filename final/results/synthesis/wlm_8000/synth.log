@@ -1,0 +1,238 @@
+host=ws34  2026-12-11 14:05:57  lib=saed32rvt_tt1p05v25c.db  wire_load_model=8000
+>>> synthesizing B0, X1, X2, X3 at 2.0 ns ...
+    B0 at 2.0 ns done after 709s
+    X2 at 2.0 ns done after 714s
+    X1 at 2.0 ns done after 723s
+    X3 at 2.0 ns done after 735s
+>>> synthesizing B0, X1, X2, X3 at 1.0 ns ...
+    B0 at 1.0 ns done after 960s
+    X2 at 1.0 ns done after 1058s
+    X1 at 1.0 ns done after 1114s
+    X3 at 1.0 ns done after 1134s
+variant period_ns area_um2 core_period_ns core_fmax_MHz limiting_edges wire_load dynamic_power leakage
+B0 2.000 438039.0 3.1261 319.9 rise->rise 8000 71.6454mW 45.6813mW
+X1 2.000 449156.3 3.2280 309.8 rise->rise 8000 72.1465mW 46.5753mW
+X2 2.000 461219.0 3.2492 307.8 rise->rise 8000 72.3871mW 47.4913mW
+X3 2.000 467033.1 3.1920 313.3 rise->rise 8000 72.7190mW 48.2121mW
+B0 1.000 426086.9 3.2200 310.6 rise->rise 8000 143.2723mW 42.8745mW
+X1 1.000 437375.7 3.2063 311.9 rise->rise 8000 144.2577mW 43.8193mW
+X2 1.000 450178.2 3.2742 305.4 rise->rise 8000 144.7013mW 44.8669mW
+X3 1.000 456918.1 3.2142 311.1 rise->rise 8000 145.3873mW 45.3044mW
+--- worst paths (core: cache arrays left out)
+B0 2.0 core rise->rise slack -1.1261 required_period 3.1261 from dut/ieu/c/Rs1EReg/q_reg[1]/CLK to dut/mdu.mdu/mul/PP1Reg/q_reg[125]/D
+B0 2.0 core fall->fall slack 1.8204 required_period 0.1796 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+B0 2.0 core rise->fall slack 0.1268 required_period 1.7464 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[8][62]/D
+B0 2.0 core fall->rise slack 0.5731 required_period 0.8538 from dut/ieu/dp/regf/rf_reg[18][63]/CLK to dut/ieu/dp/RD1EReg/q_reg[63]/D
+X1 2.0 core rise->rise slack -1.2280 required_period 3.2280 from dut/mdu.mdu/div.div/wreg/q_reg[8]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[10]/D
+X1 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X1 2.0 core rise->fall slack 0.1160 required_period 1.7680 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[16][39]/D
+X1 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][38]/CLK to dut/ieu/dp/RD1EReg/q_reg[38]/D
+X1 2.0 through xqmac8 slack -0.9636 required_period 2.9636 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 2.0 core rise->rise slack -1.2492 required_period 3.2492 from dut/mdu.mdu/div.div/wreg/q_reg[16]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[4]/D
+X2 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X2 2.0 core rise->fall slack 0.1160 required_period 1.7680 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[16][39]/D
+X2 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][62]/CLK to dut/ieu/dp/RD1EReg/q_reg[62]/D
+X2 2.0 through xqmac8 slack -0.9370 required_period 2.9370 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 2.0 through xrequant slack -1.1623 required_period 3.1623 from dut/ieu/c/RdMReg/q_reg[0]/CLK to dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[62]/D
+X3 2.0 core rise->rise slack -1.1920 required_period 3.1920 from dut/mdu.mdu/div.div/dabsreg/q_reg[49]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[58]/D
+X3 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X3 2.0 core rise->fall slack 0.1218 required_period 1.7565 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[24][62]/D
+X3 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][36]/CLK to dut/ieu/dp/RD1EReg/q_reg[36]/D
+X3 2.0 through xqmac8 slack -0.8720 required_period 2.8720 from dut/ieu/c/RdMReg/q_reg[3]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X3 2.0 through xrequant slack -1.1397 required_period 3.1397 from dut/ieu/c/Rs2EReg/q_reg[0]/CLK to dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[62]/D
+X3 2.0 through xqldmac slack -0.8546 required_period 2.8546 from dut/lsu/ReadDataMWReg/q_reg[24]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[50]/D
+B0 1.0 core rise->rise slack -2.2200 required_period 3.2200 from dut/mdu.mdu/div.div/dabsreg/q_reg[16]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[32]/D
+B0 1.0 core fall->fall slack 0.8227 required_period 0.1773 from dut/ieu/dp/regf/rf_reg[16][63]/CLK to dut/ieu/dp/regf/rf_reg[16][63]/D
+B0 1.0 core rise->fall slack -0.1935 required_period 1.3870 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[19][42]/D
+B0 1.0 core fall->rise slack 0.0754 required_period 0.8492 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X1 1.0 core rise->rise slack -2.2063 required_period 3.2063 from dut/mdu.mdu/div.div/wreg/q_reg[8]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[59]/D
+X1 1.0 core fall->fall slack 0.8181 required_period 0.1819 from dut/ieu/dp/regf/rf_reg[24][63]/CLK to dut/ieu/dp/regf/rf_reg[24][63]/D
+X1 1.0 core rise->fall slack -0.1947 required_period 1.3894 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[30][21]/D
+X1 1.0 core fall->rise slack 0.0708 required_period 0.8585 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X1 1.0 through xqmac8 slack -1.8104 required_period 2.8104 from dut/ieu/c/RdMReg/q_reg[2]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 1.0 core rise->rise slack -2.2742 required_period 3.2742 from dut/mdu.mdu/div.div/dabsreg/q_reg[33]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[29]/D
+X2 1.0 core fall->fall slack 0.8183 required_period 0.1817 from dut/ieu/dp/regf/rf_reg[8][39]/CLK to dut/ieu/dp/regf/rf_reg[8][39]/D
+X2 1.0 core rise->fall slack -0.1664 required_period 1.3329 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[7][62]/D
+X2 1.0 core fall->rise slack 0.0708 required_period 0.8585 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X2 1.0 through xqmac8 slack -1.8229 required_period 2.8229 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 1.0 through xrequant slack -2.1369 required_period 3.1369 from dut/mdu.mdu/xq.xreq.xrequant/RightMReg/q_reg[1]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[15]/D
+X3 1.0 core rise->rise slack -2.2142 required_period 3.2142 from dut/mdu.mdu/div.div/xreg/q_reg[63]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[22]/D
+X3 1.0 core fall->fall slack 0.8181 required_period 0.1819 from dut/ieu/dp/regf/rf_reg[24][63]/CLK to dut/ieu/dp/regf/rf_reg[24][63]/D
+X3 1.0 core rise->fall slack -0.1708 required_period 1.3416 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[10][54]/D
+X3 1.0 core fall->rise slack 0.0701 required_period 0.8598 from dut/ieu/dp/regf/rf_reg[18][60]/CLK to dut/ieu/dp/RD1EReg/q_reg[60]/D
+X3 1.0 through xqmac8 slack -1.7999 required_period 2.7999 from dut/ieu/c/RdMReg/q_reg[1]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X3 1.0 through xrequant slack -2.0841 required_period 3.0841 from dut/mdu.mdu/xq.xreq.xrequant/RightMReg/q_reg[1]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[51]/D
+X3 1.0 through xqldmac slack -1.4557 required_period 2.4557 from dut/ieu/c/RdMReg/q_reg[1]/CLK to dut/xqldmac.xqldmac/PackedWReg/q_reg[2]/D
+--- area by unit at 2.0 ns (um2)
+[B0]
+  dut 437852.5056
+  dut/ebu.ebu 1716.9969
+  dut/hzu 53.1161
+  dut/ieu 42704.5794
+  dut/ieu/dp/regf 25922.4343
+  dut/ifu 163223.2251
+  dut/lsu 100369.8545
+  dut/mdu.mdu 51092.0927
+  dut/priv.priv 78656.0442
+[X1]
+  dut 448969.7807
+  dut/ebu.ebu 1725.1295
+  dut/hzu 48.7956
+  dut/ieu 48161.0511
+  dut/ieu/dp/regf 29613.3676
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 225.9340
+  dut/ifu 163388.4187
+  dut/lsu 100379.2578
+  dut/mdu.mdu 56518.5753
+  dut/mdu.mdu/xq.XqMReg 16.7735
+  dut/mdu.mdu/xq.xqmac.xqmac8 5474.5159
+  dut/priv.priv 78689.0829
+[X2]
+  dut 461032.4714
+  dut/ebu.ebu 1717.7593
+  dut/hzu 48.0332
+  dut/ieu 48131.3163
+  dut/ieu/dp/regf 29608.2848
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 227.2047
+  dut/ifu 163139.8658
+  dut/lsu 100386.3739
+  dut/mdu.mdu 68888.2719
+  dut/mdu.mdu/xq.XqMReg 29.7348
+  dut/mdu.mdu/xq.xqmac.xqmac8 5478.8363
+  dut/mdu.mdu/xq.xreq.xrequant 12044.3923
+  dut/priv.priv 78667.9890
+[X3]
+  dut 466846.5235
+  dut/ebu.ebu 1810.0136
+  dut/hzu 48.7956
+  dut/ieu 47875.1391
+  dut/ieu/dp/regf 29537.6327
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 225.9340
+  dut/ifu 163125.1254
+  dut/lsu 100406.7054
+  dut/mdu.mdu 68686.9899
+  dut/mdu.mdu/xq.XqMReg 29.7348
+  dut/mdu.mdu/xq.xqmac.xqmac8 5461.3004
+  dut/mdu.mdu/xq.xreq.xrequant 11939.1767
+  dut/priv.priv 78700.5194
+  dut/xqldmac.XqaccMReg 16.0111
+  dut/xqldmac.xqldmac 6152.8262
+FAILURES=0   reports: /home/m114/m114062512/CA/x3_rtl/build_synth_1211_140557
+
+================ SUMMARY ================
+host=ws34  2026-12-11 14:05:57  lib=saed32rvt_tt1p05v25c.db  wire_load_model=8000
+variant period_ns area_um2 core_period_ns core_fmax_MHz limiting_edges wire_load dynamic_power leakage
+B0 2.000 438039.0 3.1261 319.9 rise->rise 8000 71.6454mW 45.6813mW
+X1 2.000 449156.3 3.2280 309.8 rise->rise 8000 72.1465mW 46.5753mW
+X2 2.000 461219.0 3.2492 307.8 rise->rise 8000 72.3871mW 47.4913mW
+X3 2.000 467033.1 3.1920 313.3 rise->rise 8000 72.7190mW 48.2121mW
+B0 1.000 426086.9 3.2200 310.6 rise->rise 8000 143.2723mW 42.8745mW
+X1 1.000 437375.7 3.2063 311.9 rise->rise 8000 144.2577mW 43.8193mW
+X2 1.000 450178.2 3.2742 305.4 rise->rise 8000 144.7013mW 44.8669mW
+X3 1.000 456918.1 3.2142 311.1 rise->rise 8000 145.3873mW 45.3044mW
+--- worst paths (core: cache arrays left out)
+B0 2.0 core rise->rise slack -1.1261 required_period 3.1261 from dut/ieu/c/Rs1EReg/q_reg[1]/CLK to dut/mdu.mdu/mul/PP1Reg/q_reg[125]/D
+B0 2.0 core fall->fall slack 1.8204 required_period 0.1796 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+B0 2.0 core rise->fall slack 0.1268 required_period 1.7464 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[8][62]/D
+B0 2.0 core fall->rise slack 0.5731 required_period 0.8538 from dut/ieu/dp/regf/rf_reg[18][63]/CLK to dut/ieu/dp/RD1EReg/q_reg[63]/D
+X1 2.0 core rise->rise slack -1.2280 required_period 3.2280 from dut/mdu.mdu/div.div/wreg/q_reg[8]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[10]/D
+X1 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X1 2.0 core rise->fall slack 0.1160 required_period 1.7680 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[16][39]/D
+X1 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][38]/CLK to dut/ieu/dp/RD1EReg/q_reg[38]/D
+X1 2.0 through xqmac8 slack -0.9636 required_period 2.9636 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 2.0 core rise->rise slack -1.2492 required_period 3.2492 from dut/mdu.mdu/div.div/wreg/q_reg[16]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[4]/D
+X2 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X2 2.0 core rise->fall slack 0.1160 required_period 1.7680 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[16][39]/D
+X2 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][62]/CLK to dut/ieu/dp/RD1EReg/q_reg[62]/D
+X2 2.0 through xqmac8 slack -0.9370 required_period 2.9370 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 2.0 through xrequant slack -1.1623 required_period 3.1623 from dut/ieu/c/RdMReg/q_reg[0]/CLK to dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[62]/D
+X3 2.0 core rise->rise slack -1.1920 required_period 3.1920 from dut/mdu.mdu/div.div/dabsreg/q_reg[49]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[58]/D
+X3 2.0 core fall->fall slack 1.8157 required_period 0.1843 from dut/ieu/dp/regf/rf_reg[24][0]/CLK to dut/ieu/dp/regf/rf_reg[24][0]/D
+X3 2.0 core rise->fall slack 0.1218 required_period 1.7565 from dut/ieu/c/RdWReg/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[24][62]/D
+X3 2.0 core fall->rise slack 0.5684 required_period 0.8631 from dut/ieu/dp/regf/rf_reg[18][36]/CLK to dut/ieu/dp/RD1EReg/q_reg[36]/D
+X3 2.0 through xqmac8 slack -0.8720 required_period 2.8720 from dut/ieu/c/RdMReg/q_reg[3]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X3 2.0 through xrequant slack -1.1397 required_period 3.1397 from dut/ieu/c/Rs2EReg/q_reg[0]/CLK to dut/mdu.mdu/xq.xreq.xrequant/ProdMReg/q_reg[62]/D
+X3 2.0 through xqldmac slack -0.8546 required_period 2.8546 from dut/lsu/ReadDataMWReg/q_reg[24]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[50]/D
+B0 1.0 core rise->rise slack -2.2200 required_period 3.2200 from dut/mdu.mdu/div.div/dabsreg/q_reg[16]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[32]/D
+B0 1.0 core fall->fall slack 0.8227 required_period 0.1773 from dut/ieu/dp/regf/rf_reg[16][63]/CLK to dut/ieu/dp/regf/rf_reg[16][63]/D
+B0 1.0 core rise->fall slack -0.1935 required_period 1.3870 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[19][42]/D
+B0 1.0 core fall->rise slack 0.0754 required_period 0.8492 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X1 1.0 core rise->rise slack -2.2063 required_period 3.2063 from dut/mdu.mdu/div.div/wreg/q_reg[8]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[59]/D
+X1 1.0 core fall->fall slack 0.8181 required_period 0.1819 from dut/ieu/dp/regf/rf_reg[24][63]/CLK to dut/ieu/dp/regf/rf_reg[24][63]/D
+X1 1.0 core rise->fall slack -0.1947 required_period 1.3894 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[30][21]/D
+X1 1.0 core fall->rise slack 0.0708 required_period 0.8585 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X1 1.0 through xqmac8 slack -1.8104 required_period 2.8104 from dut/ieu/c/RdMReg/q_reg[2]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 1.0 core rise->rise slack -2.2742 required_period 3.2742 from dut/mdu.mdu/div.div/dabsreg/q_reg[33]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[29]/D
+X2 1.0 core fall->fall slack 0.8183 required_period 0.1817 from dut/ieu/dp/regf/rf_reg[8][39]/CLK to dut/ieu/dp/regf/rf_reg[8][39]/D
+X2 1.0 core rise->fall slack -0.1664 required_period 1.3329 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[7][62]/D
+X2 1.0 core fall->rise slack 0.0708 required_period 0.8585 from dut/ieu/dp/regf/rf_reg[18][58]/CLK to dut/ieu/dp/RD1EReg/q_reg[58]/D
+X2 1.0 through xqmac8 slack -1.8229 required_period 2.8229 from dut/ieu/c/RdMReg/q_reg[4]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X2 1.0 through xrequant slack -2.1369 required_period 3.1369 from dut/mdu.mdu/xq.xreq.xrequant/RightMReg/q_reg[1]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[15]/D
+X3 1.0 core rise->rise slack -2.2142 required_period 3.2142 from dut/mdu.mdu/div.div/xreg/q_reg[63]/CLK to dut/mdu.mdu/div.div/wreg/q_reg[22]/D
+X3 1.0 core fall->fall slack 0.8181 required_period 0.1819 from dut/ieu/dp/regf/rf_reg[24][63]/CLK to dut/ieu/dp/regf/rf_reg[24][63]/D
+X3 1.0 core rise->fall slack -0.1708 required_period 1.3416 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[10][54]/D
+X3 1.0 core fall->rise slack 0.0701 required_period 0.8598 from dut/ieu/dp/regf/rf_reg[18][60]/CLK to dut/ieu/dp/RD1EReg/q_reg[60]/D
+X3 1.0 through xqmac8 slack -1.7999 required_period 2.7999 from dut/ieu/c/RdMReg/q_reg[1]/CLK to dut/mdu.mdu/xq.xqmac.xqmac8/SumMReg/q_reg[17]/D
+X3 1.0 through xrequant slack -2.0841 required_period 3.0841 from dut/mdu.mdu/xq.xreq.xrequant/RightMReg/q_reg[1]/CLK to dut/mdu.mdu/MDUResultWReg/q_reg[51]/D
+X3 1.0 through xqldmac slack -1.4557 required_period 2.4557 from dut/ieu/c/RdMReg/q_reg[1]/CLK to dut/xqldmac.xqldmac/PackedWReg/q_reg[2]/D
+--- area by unit at 2.0 ns (um2)
+[B0]
+  dut 437852.5056
+  dut/ebu.ebu 1716.9969
+  dut/hzu 53.1161
+  dut/ieu 42704.5794
+  dut/ieu/dp/regf 25922.4343
+  dut/ifu 163223.2251
+  dut/lsu 100369.8545
+  dut/mdu.mdu 51092.0927
+  dut/priv.priv 78656.0442
+[X1]
+  dut 448969.7807
+  dut/ebu.ebu 1725.1295
+  dut/hzu 48.7956
+  dut/ieu 48161.0511
+  dut/ieu/dp/regf 29613.3676
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 225.9340
+  dut/ifu 163388.4187
+  dut/lsu 100379.2578
+  dut/mdu.mdu 56518.5753
+  dut/mdu.mdu/xq.XqMReg 16.7735
+  dut/mdu.mdu/xq.xqmac.xqmac8 5474.5159
+  dut/priv.priv 78689.0829
+[X2]
+  dut 461032.4714
+  dut/ebu.ebu 1717.7593
+  dut/hzu 48.0332
+  dut/ieu 48131.3163
+  dut/ieu/dp/regf 29608.2848
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 227.2047
+  dut/ifu 163139.8658
+  dut/lsu 100386.3739
+  dut/mdu.mdu 68888.2719
+  dut/mdu.mdu/xq.XqMReg 29.7348
+  dut/mdu.mdu/xq.xqmac.xqmac8 5478.8363
+  dut/mdu.mdu/xq.xreq.xrequant 12044.3923
+  dut/priv.priv 78667.9890
+[X3]
+  dut 466846.5235
+  dut/ebu.ebu 1810.0136
+  dut/hzu 48.7956
+  dut/ieu 47875.1391
+  dut/ieu/dp/regf 29537.6327
+  dut/ieu/dp/xqmacsrc.RD4EReg 982.2666
+  dut/ieu/dp/xqmacsrc.fcemux 225.9340
+  dut/ifu 163125.1254
+  dut/lsu 100406.7054
+  dut/mdu.mdu 68686.9899
+  dut/mdu.mdu/xq.XqMReg 29.7348
+  dut/mdu.mdu/xq.xqmac.xqmac8 5461.3004
+  dut/mdu.mdu/xq.xreq.xrequant 11939.1767
+  dut/priv.priv 78700.5194
+  dut/xqldmac.XqaccMReg 16.0111
+  dut/xqldmac.xqldmac 6152.8262
+FAILURES=0   reports: /home/m114/m114062512/CA/x3_rtl/build_synth_1211_140557

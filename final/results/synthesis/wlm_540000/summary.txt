@@ -1,0 +1,218 @@
+host=ws34  2026-12-10 19:47:30  lib=saed32rvt_tt1p05v25c.db
+variant period_ns area_um2 required_ns fmax_MHz limiting_edges dynamic_power leakage
+ 71.6733mW 46.9787mW
+ 72.2200mW 47.9720mW
+ 72.4208mW 49.2617mW
+ 72.7724mW 49.6801mW
+ 143.3195mW 43.8038mW
+ 144.2901mW 45.1477mW
+ 144.7713mW 45.9532mW
+ 145.4340mW 45.9040mW
+--- worst paths
+B0 2.0 rise->rise slack -12.4582 required_period 14.4582 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[0].wordram.CacheDataMem/ram.RAM_reg[1][31]/D
+B0 2.0 fall->fall slack 1.5304 required_period 0.4696 from dut/ieu/dp/regf/rf_reg[19][63]/CLK to dut/ieu/dp/regf/rf_reg[19][63]/D
+B0 2.0 rise->fall slack -2.0914 required_period 6.1829 from dut/ieu/c/RdWReg/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[16][63]/D
+B0 2.0 fall->rise slack -1.1755 required_period 4.3510 from clk to HCLK
+X1 2.0 rise->rise slack -11.8617 required_period 13.8617 from dut/ieu/c/Rs1EReg/q_reg[1]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[1][119]/D
+X1 2.0 fall->fall slack 1.5058 required_period 0.4942 from dut/ieu/dp/regf/rf_reg[2][39]/CLK to dut/ieu/dp/regf/rf_reg[2][39]/D
+X1 2.0 rise->fall slack -1.9904 required_period 5.9807 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[8][63]/D
+X1 2.0 fall->rise slack -1.1755 required_period 4.3510 from clk to HCLK
+X2 2.0 rise->rise slack -12.3843 required_period 14.3843 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[1].wordram.CacheDataMem/ram.RAM_reg[4][119]/D
+X2 2.0 fall->fall slack 1.5053 required_period 0.4947 from dut/ieu/dp/regf/rf_reg[2][63]/CLK to dut/ieu/dp/regf/rf_reg[2][63]/D
+X2 2.0 rise->fall slack -1.9393 required_period 5.8787 from dut/ieu/c/RdWReg/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[16][34]/D
+X2 2.0 fall->rise slack -1.1755 required_period 4.3510 from clk to HCLK
+X3 2.0 rise->rise slack -12.4051 required_period 14.4051 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[3].wordram.CacheDataMem/ram.RAM_reg[3][107]/D
+X3 2.0 fall->fall slack 1.5055 required_period 0.4945 from dut/ieu/dp/regf/rf_reg[2][63]/CLK to dut/ieu/dp/regf/rf_reg[2][63]/D
+X3 2.0 rise->fall slack -2.0412 required_period 6.0824 from dut/ieu/c/RdWReg/q_reg[0]/CLK to dut/ieu/dp/regf/rf_reg[2][39]/D
+X3 2.0 fall->rise slack -1.1755 required_period 4.3510 from clk to HCLK
+B0 1.0 rise->rise slack -13.0127 required_period 14.0127 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[0].wordram.CacheDataMem/ram.RAM_reg[3][95]/D
+B0 1.0 fall->fall slack 0.5304 required_period 0.4696 from dut/ieu/dp/regf/rf_reg[15][39]/CLK to dut/ieu/dp/regf/rf_reg[15][39]/D
+B0 1.0 rise->fall slack -2.6976 required_period 6.3952 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[13][14]/D
+B0 1.0 fall->rise slack -1.6755 required_period 4.3510 from clk to HCLK
+X1 1.0 rise->rise slack -12.6415 required_period 13.6415 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[0].wordram.CacheDataMem/ram.RAM_reg[1][19]/D
+X1 1.0 fall->fall slack 0.5048 required_period 0.4952 from dut/ieu/dp/regf/rf_reg[11][39]/CLK to dut/ieu/dp/regf/rf_reg[11][39]/D
+X1 1.0 rise->fall slack -2.5497 required_period 6.0993 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[25][45]/D
+X1 1.0 fall->rise slack -1.6755 required_period 4.3510 from clk to HCLK
+X2 1.0 rise->rise slack -13.3095 required_period 14.3095 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][127]/D
+X2 1.0 fall->fall slack 0.5055 required_period 0.4945 from dut/ieu/dp/regf/rf_reg[2][63]/CLK to dut/ieu/dp/regf/rf_reg[2][63]/D
+X2 1.0 rise->fall slack -2.6988 required_period 6.3976 from dut/ieu/c/controlregW/q_reg[2]/CLK to dut/ieu/dp/regf/rf_reg[28][34]/D
+X2 1.0 fall->rise slack -1.6755 required_period 4.3510 from clk to HCLK
+X3 1.0 rise->rise slack -13.2725 required_period 14.2725 from dut/ifu/Spill.spill/CurrState_reg[0]/CLK to dut/ifu/bus.icache.icache/CacheWays[0]/word[2].wordram.CacheDataMem/ram.RAM_reg[0][122]/D
+X3 1.0 fall->fall slack 0.5058 required_period 0.4942 from dut/ieu/dp/regf/rf_reg[2][63]/CLK to dut/ieu/dp/regf/rf_reg[2][63]/D
+X3 1.0 rise->fall slack -2.4912 required_period 5.9824 from dut/ieu/c/controlregW/q_reg[1]/CLK to dut/ieu/dp/regf/rf_reg[16][47]/D
+X3 1.0 fall->rise slack -1.6755 required_period 4.3510 from clk to HCLK
+--- area by unit at 2.0 ns (um2)
+[B0]
+  dut/ebu.ebu 1728.9417
+  dut/ieu 44167.6865
+  dut/ieu/dp/regf 27287.4418
+  dut/ifu 165930.6213
+  dut/ifu/bpred.bpred 69291.8548
+  dut/ifu/bpred.bpred/dynamicbp.PCLinkDReg 722.2773
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor 2059.8372
+  dut/ifu/bpred.bpred/dynamicbp.RASPredictor 17311.0189
+  dut/ifu/bpred.bpred/dynamicbp.TargetPredictor 44811.9418
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetDReg 718.7192
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetEReg 716.6861
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1 524.2991
+  dut/ifu/bpred.bpred/dynamicbp.pcmuxbp 503.4593
+  dut/ifu/bus.icache.UnCachedDataMux 311.8347
+  dut/ifu/bus.icache.ahbcacheinterface 9149.6925
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[0].fb 1001.0732
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[1].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[2].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[3].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[4].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[5].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[6].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[7].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/localadrmux 484.6526
+  dut/ifu/bus.icache.icache 73974.2043
+  dut/ifu/bus.icache.icache/CacheBusAdrMux 467.1167
+  dut/ifu/bus.icache.icache/CacheWays[0] 63059.2276
+  dut/ifu/bus.icache.icache/EarlyReturnMux 5086.4381
+  dut/ifu/bus.icache.icache/ReadDataAOMux 1045.0402
+  dut/ifu/bus.icache.icache/subcachelineread 4075.7074
+  dut/lsu 100922.1094
+  dut/lsu/bus.dcache.ahbcacheinterface 7101.5459
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[0].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[1].fb 610.4539
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[2].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[3].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[4].fb 610.1998
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[5].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[6].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[7].fb 609.4373
+[X1]
+  dut/ebu.ebu 1737.8367
+  dut/ieu 49977.4184
+  dut/ieu/dp/regf 31236.0772
+  dut/ieu/dp/xqmacsrc.RD4EReg 986.3329
+  dut/ifu 166006.3562
+  dut/ifu/bpred.bpred 69079.8986
+  dut/ifu/bpred.bpred/dynamicbp.PCLinkDReg 718.2110
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor 2058.0581
+  dut/ifu/bpred.bpred/dynamicbp.RASPredictor 17372.5218
+  dut/ifu/bpred.bpred/dynamicbp.TargetPredictor 44556.7812
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetDReg 722.7855
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetEReg 714.6529
+  dut/ifu/bpred.bpred/dynamicbp.pcmux1 519.4703
+  dut/ifu/bpred.bpred/dynamicbp.pcmuxbp 498.1222
+  dut/ifu/bus.icache.UnCachedDataMux 313.1054
+  dut/ifu/bus.icache.ahbcacheinterface 9117.6703
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[0].fb 993.7031
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[1].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[2].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[3].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[4].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[5].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[6].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[7].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/localadrmux 487.7023
+  dut/ifu/bus.icache.icache 74352.8788
+  dut/ifu/bus.icache.icache/CacheBusAdrMux 469.1498
+  dut/ifu/bus.icache.icache/CacheWays[0] 63475.7696
+  dut/ifu/bus.icache.icache/EarlyReturnMux 5113.6315
+  dut/ifu/bus.icache.icache/ReadDataAOMux 1052.1562
+  dut/ifu/bus.icache.icache/subcachelineread 3985.9945
+  dut/lsu 101540.1877
+  dut/lsu/bus.dcache.ahbcacheinterface 7472.8503
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[0].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[1].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[2].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[3].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[4].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[5].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[6].fb 609.4373
+[X2]
+  dut/ebu.ebu 1820.6876
+  dut/ieu 49255.1411
+  dut/ieu/dp/regf 31208.3755
+  dut/ieu/dp/xqmacsrc.RD4EReg 984.2997
+  dut/ifu 164695.2273
+  dut/ifu/bpred.bpred 67886.6925
+  dut/ifu/bpred.bpred/dynamicbp.PCLinkDReg 716.1778
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor 2045.0968
+  dut/ifu/bpred.bpred/dynamicbp.RASPredictor 16402.1999
+  dut/ifu/bpred.bpred/dynamicbp.TargetPredictor 44527.0464
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetDReg 722.7855
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetEReg 716.6861
+  dut/ifu/bpred.bpred/dynamicbp.pccorrectemux 328.8623
+  dut/ifu/bpred.bpred/dynamicbp.pcmuxbp 504.9841
+  dut/ifu/bus.icache.UnCachedDataMux 315.9010
+  dut/ifu/bus.icache.ahbcacheinterface 9138.5101
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[0].fb 989.8909
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[1].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[2].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[3].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[4].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[5].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[6].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[7].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/localadrmux 488.7189
+  dut/ifu/bus.icache.icache 74067.9834
+  dut/ifu/bus.icache.icache/CacheBusAdrMux 469.1498
+  dut/ifu/bus.icache.icache/CacheWays[0] 63238.1450
+  dut/ifu/bus.icache.icache/EarlyReturnMux 5078.3055
+  dut/ifu/bus.icache.icache/ReadDataAOMux 1046.8192
+  dut/ifu/bus.icache.icache/subcachelineread 3985.7404
+  dut/lsu 100778.5181
+  dut/lsu/bus.dcache.ahbcacheinterface 7095.9548
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[0].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[1].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[2].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[3].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[4].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[5].fb 610.4539
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[6].fb 611.4705
+[X3]
+  dut/ebu.ebu 1824.2457
+  dut/ieu 49538.2575
+  dut/ieu/dp/regf 31220.8285
+  dut/ieu/dp/xqmacsrc.RD4EReg 986.3329
+  dut/ifu 165119.9020
+  dut/ifu/bpred.bpred 68137.2785
+  dut/ifu/bpred.bpred/dynamicbp.PCLinkDReg 722.2773
+  dut/ifu/bpred.bpred/dynamicbp.Predictor.DirPredictor 2062.8869
+  dut/ifu/bpred.bpred/dynamicbp.RASPredictor 16395.0839
+  dut/ifu/bpred.bpred/dynamicbp.TargetPredictor 44761.8754
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetDReg 722.7855
+  dut/ifu/bpred.bpred/dynamicbp.genblk3.RASTargetEReg 720.7524
+  dut/ifu/bpred.bpred/dynamicbp.pccorrectemux 340.2988
+  dut/ifu/bpred.bpred/dynamicbp.pcmuxbp 502.9510
+  dut/ifu/bus.icache.UnCachedDataMux 317.9341
+  dut/ifu/bus.icache.ahbcacheinterface 9107.7587
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[0].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[1].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[2].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[3].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[4].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[5].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[6].fb 985.5705
+  dut/ifu/bus.icache.ahbcacheinterface/fetchbufferbeat[7].fb 983.5373
+  dut/ifu/bus.icache.ahbcacheinterface/localadrmux 487.7023
+  dut/ifu/bus.icache.icache 74263.1660
+  dut/ifu/bus.icache.icache/CacheBusAdrMux 469.1498
+  dut/ifu/bus.icache.icache/CacheWays[0] 63420.1121
+  dut/ifu/bus.icache.icache/EarlyReturnMux 5087.9630
+  dut/ifu/bus.icache.icache/ReadDataAOMux 1048.5982
+  dut/ifu/bus.icache.icache/subcachelineread 3987.7735
+  dut/lsu 101534.0882
+  dut/lsu/bus.dcache.ahbcacheinterface 7468.2757
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[0].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[1].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[2].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[3].fb 609.4373
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[4].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[5].fb 611.4705
+  dut/lsu/bus.dcache.ahbcacheinterface/fetchbufferbeat[6].fb 611.4705
+--- SAED32 SRAM files
+/usr/cadtool/ee6455/SAED32_EDK/lib/sram/db_nldm/saed32sram_tt1p05v25c.db
+/usr/cadtool/ee6455/SAED32_EDK/lib/sram_lp/db_nldm/saed32sramlp_tt1p05v25c_i0p78v.db
+/usr/cadtool/ee6455/SAED32_EDK/lib/sram_lp/db_nldm/saed32sramlp_tt1p05v25c_i0p85v.db
+/usr/cadtool/ee6455/SAED32_EDK/lib/sram_lp/db_nldm/saed32sramlp_tt1p05v25c_i1p05v.db
+
+/usr/cadtool/ee6455/SAED32_EDK/lib/sram/:
+db_ccs
+db_nldm
+FAILURES=0   reports: /home/m114/m114062512/CA/x3_rtl/build_synth_1210_194730
